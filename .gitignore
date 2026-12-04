@@ -1,0 +1,29 @@
+# Environments & Secrets (NEVER commit API keys)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python & Virtualenvs
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Runtime Databases, Parsed Caches & User Uploads
+volumes/
+data/parsed/
+data/index/
+data/custom_uploads/
+*.db
+*.npz
+
+# Agent / IDE / OS metadata
+.agents/
+.claude/
+.DS_Store
+.idea/
+.vscode/

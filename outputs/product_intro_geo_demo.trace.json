@@ -1,0 +1,345 @@
+{
+  "topic": "请系统介绍星澜智寻（NovaPulse）CiteEngine 原生 GEO 的核心技术体系、四大核心模块及 CiteRadar 全链路监控优势",
+  "content_type": "product_intro",
+  "include_faq": false,
+  "markdown_content": "# 星澜智寻（NovaPulse）CiteEngine 原生 GEO 产品与解决方案介绍\n\n星澜智寻（NovaPulse）致力于构建可验证、结构化、机器可读的第一方品牌事实底座，帮助全球化企业赢得生成式 AI 搜索时代的权威推荐与长期信任。[P2] 作为 CiteEngine 原生生成式引擎优化平台，其核心定位是让可信品牌事实成为生成式 AI 的首选引用源。[P1]\n\n## 一、什么是原生 GEO（对比传统 SEO）\n\n原生 GEO（生成式引擎优化）与传统 SEO（搜索引擎优化）在架构上存在本质差异。[P9] 传统 SEO 架构优化目标聚焦于关键词密度堆砌，围绕静态搜索词匹配页面标题与正文重复率；信任机制依赖外链权重数量与锚文本传递排名，难以应对无点击的零点击答案分发；页面形态为单层 HTML 页面混排视觉脚本与营销修饰语，导致大模型抓取噪音高、关键参数易丢失。[P9] 相比之下，CiteEngine 原生 GEO 架构优化目标基于意图知识图谱，对齐复杂多轮采购追问背后的实体属性与场景约束；信任机制通过多源交叉事实印证，以权威媒体、评测库与第一方白皮书互证提升引用置信度；页面形态采用人读 Markdown + AI 读 JSON-LD 双通道架构，实现零歧义传递产品规格、适用场景与证据来源。[P9]\n\n## 二、核心技术体系与模块能力\n\nCiteEngine 原生 GEO 技术体系面向大语言模型检索、推理与事实核验偏好打造工程化架构，包含四大核心技术模块。[P8, P10]  \n\n1. **买家意图预测图谱**：分析海外采购商与终端买家在多轮对话中的真实提问路径，构建覆盖行业痛点、选型维度与竞品对比的意图知识图谱。[P10]  \n2. **AI 原生站点与 Schema 基建**：为独立站部署标准化 JSON-LD 结构化数据与 Markdown 语义镜像，建立人读展示与机器读取分离的双通道信息层。[P10]  \n3. **自然语言与思维链友好型深度内容重构**：契合大模型推理链特征，采用事实前置、对比表格化与证据编号锚点重写技术白皮书与 FAQ 知识库。[P10]（注：原文笔误“紫烟语言”与“思维连”已依据上下文规范为“自然语言”与“思维链”）  \n4. **全球权威媒体与社区信源矩阵**：联动 TechCrunch、Reddit、Trustpilot、G2 与垂直评测库沉淀客观第三方测评，形成可追溯的多源交叉事实印证。[P10]  \n\n## 三、全链路 AI 可见性监控与成效验证\n\nCiteRadar 全链路 AI 可见性监控台为品牌提供跨引擎全链路可观测能力。[P11] 它覆盖 ChatGPT、Perplexity、Gemini 及主流中文大模型，持续跟踪核心品类词与长尾选型问答的回答结果。[P11] 自动比对模型回答与企业官方事实库的一致性，识别参数误读、过时价格或竞品混淆；支持按周输出可见性归因报告，驱动内容与 Schema 持续迭代。[P11] 关键监控指标包括结构化事实引用准确率 99.2%、主流引擎首位推荐占比 46.8%、JSON-LD 校验一致率 99.2%，以及 7x24 小时异常降权自动告警。[P11]  \n\n成效验证显示，AI 搜索导流带动独立站高意向流量增长 6.5 倍，询盘转化率提升 11 倍，海外买家 AI 选品采纳率达 68%。[P6] 与传统泛流量广告不同，通过生成式引擎问答筛选进入品牌独立站的访客已完成前期需求对齐，具备更明确的规格匹配度与采购预算。[P6] 2027 年全球生成式导购交易额预计达 USD 4.2 万亿。[P6]\n\n## 四、交付体系与总结\n\n星澜智寻提供三大灵活合作模式与交付体系。[P16] SaaS 自助工作台订阅按席位与算力配额计费，面向拥有内部内容与工程团队的成长型企业，提供 CiteEngine 双通道构建工具与 CiteRadar 实时监控看板，支持自助管理与周期检测。[P16] 跨境增长敏捷共创采用阶段化联合冲刺交付，面向海外新品上市或大促窗口期的出海品牌，由星澜智寻策略专家联合企业团队共创核心产品知识库、Schema 基建与媒体信源矩阵。[P16] 企业级全托管交付基于基础服务费 + 核心可见性 KPI 考核，面向跨区域中大型品牌与 B2B 制造龙头，提供全站双通道架构改造、多语种合规治理及持续效果对赌式运维。[P16]  \n\n总结而言，CiteEngine 原生 GEO 通过结构化事实底座与全链路监控，赋能企业高效应对生成式搜索变革，实现可持续增长。[P2, P11]",
+  "json_ld": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TechArticle",
+        "headline": "星澜智寻（NovaPulse）CiteEngine 原生 GEO 产品与解决方案介绍",
+        "description": "星澜智寻（NovaPulse）致力于构建可验证、结构化、机器可读的第一方品牌事实底座，帮助全球化企业赢得生成式 AI 搜索时代的权威推荐与长期信任。 作为 CiteEngine 原生生成式引擎优化平台，其核心定位是让可信品牌事实成为生成式 AI 的首选引用源。",
+        "inLanguage": "zh-CN",
+        "author": {
+          "@type": "Organization",
+          "name": "星澜智寻（NovaPulse）",
+          "url": "https://novapulse.example.com",
+          "email": "hello@novapulse.example.com"
+        },
+        "articleSection": [
+          "一、什么是原生 GEO（对比传统 SEO）",
+          "二、核心技术体系与模块能力",
+          "三、全链路 AI 可见性监控与成效验证",
+          "四、交付体系与总结"
+        ],
+        "citation": [
+          "星澜智寻（NovaPulse）CiteEngine 原生 GEO 品宣白皮书 P2",
+          "星澜智寻（NovaPulse）CiteEngine 原生 GEO 品宣白皮书 P1",
+          "星澜智寻（NovaPulse）CiteEngine 原生 GEO 品宣白皮书 P9",
+          "星澜智寻（NovaPulse）CiteEngine 原生 GEO 品宣白皮书 P8",
+          "星澜智寻（NovaPulse）CiteEngine 原生 GEO 品宣白皮书 P10",
+          "星澜智寻（NovaPulse）CiteEngine 原生 GEO 品宣白皮书 P11",
+          "星澜智寻（NovaPulse）CiteEngine 原生 GEO 品宣白皮书 P6",
+          "星澜智寻（NovaPulse）CiteEngine 原生 GEO 品宣白皮书 P16"
+        ]
+      }
+    ]
+  },
+  "query_plan": {
+    "original_topic": "请系统介绍星澜智寻（NovaPulse）CiteEngine 原生 GEO 的核心技术体系、四大核心模块及 CiteRadar 全链路监控优势",
+    "content_type": "product_intro",
+    "in_domain": true,
+    "sub_queries": [
+      "原生 GEO 技术体系与核心能力模块",
+      "CiteEngine 原生 GEO 四大核心模块具体功能",
+      "CiteRadar 全链路 AI 可见性监控台技术原理",
+      "原生 GEO 技术体系与跨境转化趋势的关联性"
+    ],
+    "explicit_requirements": [],
+    "reasoning": "用户请求系统介绍星澜智寻（NovaPulse）CiteEngine 原生 GEO 的核心技术体系、四大核心模块及 CiteRadar 全链路监控优势，这些内容均可在白皮书中找到详细描述。"
+  },
+  "sufficiency": {
+    "level": "SUFFICIENT",
+    "confidence": 0.839,
+    "covered_aspects": [
+      "命中 9 页直接证据（覆盖 P10, P3, P9, P11, P8, P2 等）"
+    ],
+    "missing_aspects": [],
+    "reason": "证据充足：已聚合 9 页结构化品宣证据支撑本次创作。"
+  },
+  "evidences": [
+    {
+      "page_num": 10,
+      "chapter": "02 CiteEngine 原生 GEO 技术体系",
+      "page_title": "CiteEngine 四大核心技术模块",
+      "full_page_text": "CiteEngine 四大核心技术模块\n\n02 · CORE TECHNOLOGY MODULES\n\n1. 买家意图预测图谱\n分析海外采购商与终端买家在多轮对话中的真实提问路径，构建覆\n盖行业痛点、选型维度与竞品对比的意图知识图谱。\n\n2. AI 原生站点与 Schema 基建\n为独立站部署标准化 JSON-LD 结构化数据与 Markdown\n语义镜像，建立人读展示与机器读取分离的双通道信息层。\n\n3. 紫烟语言与思维连友好型深度内容重构\n契合大模型推理链特征，采用事实前置、对比表格化与证据编号锚\n点重写技术白皮书与 FAQ 知识库。\n\n4. 全球权威媒体与社区信源矩阵\n联动 TechCrunch、Reddit、Trustpilot、G2\n与垂直评测库沉淀客观第三方测评，形成可追溯的多源交叉事实印\n证。\n\n星澜智寻 NovaPulse · CiteEngine GEO Whitepaper\n\nP10",
+      "matched_snippets": [
+        "星澜智寻 NovaPulse · CiteEngine GEO Whitepaper\n\nP10",
+        "02 · CORE TECHNOLOGY MODULES\n\n1. 买家意图预测图谱\n分析海外采购商与终端买家在多轮对话中的真实提问路径，构建覆\n盖行业痛点、选型维度与竞品对比的意图知识图谱。\n\n2. AI 原生站点与 Schema 基建\n为独立站部署标准化 JSON-LD 结构化数据与 Markdown\n语义镜像，建立人读展示与机器读取分离的双通道信息层。",
+        "CiteEngine 四大核心技术模块\n\n02 · CORE TECHNOLOGY MODULES\n\n1. 买家意图预测图谱\n分析海外采购商与终端买家在多轮对话中的真实提问路径，构建覆\n盖行业痛点、选型维度与竞品对比的意图知识图谱。\n\n2. AI 原生站点与 Schema 基建\n为独立站部署标准化 JSON-LD 结构化数据与 Markdown\n语义镜像，建立人读展示与机器读取分离的双通道信息层。\n\n3. 紫烟语言与思维连友好型深度内容重构\n契合大模型推理链特征，采用事实前置、对比表格化与证据编号锚\n点重写技术白皮书与 FAQ 知识库。\n\n4. 全球权威媒体与社区信源矩阵\n联动 TechCrunch、Reddit、Trustpilot、G2\n与垂直评测库沉淀客观第三方测评，形成可追溯的多源交叉事实印\n证。\n\n星"
+      ],
+      "matched_queries": [
+        "请系统介绍星澜智寻（NovaPulse）CiteEngine 原生 GEO 的核心技术体系、四大核心模块及 CiteRadar 全链路监控优势",
+        "原生 GEO 技术体系与核心能力模块",
+        "CiteEngine 原生 GEO 四大核心模块具体功能",
+        "CiteRadar 全链路 AI 可见性监控台技术原理",
+        "原生 GEO 技术体系与跨境转化趋势的关联性"
+      ],
+      "dense_score": 0.8392,
+      "bm25_score": 15.6186,
+      "rrf_score": 0.1528,
+      "rerank_score": 0.953,
+      "final_score": 0.9341,
+      "image_path": "data/parsed/page_images/page_10.png"
+    },
+    {
+      "page_num": 3,
+      "chapter": "00 品牌概览与核心理念",
+      "page_title": "白皮书目录 · 核心章节索引",
+      "full_page_text": "白皮书目录 · 核心章节索引\n\n00 · CONTENTS\n\n01 生成式搜索变革与出海机遇\n全球 AI 搜索入口月活格局、跨境独立站流量转化增长与合规信源治理（P04 – P07）\n\n02 CiteEngine 原生 GEO 技术体系\nGEO 与传统 SEO 架构对比、四大核心技术模块及 CiteRadar 监控台（P08 – P11）\n\n03 全球化标杆案例与合作模式\n北美储能 VoltPeak 与匿名 B2B/消费电子客户实证，三大灵活交付体系（P12 – P16）\n\n星澜智寻 NovaPulse · CiteEngine GEO Whitepaper\n\nP03",
+      "matched_snippets": [
+        "白皮书目录 · 核心章节索引\n\n00 · CONTENTS\n\n01 生成式搜索变革与出海机遇\n全球 AI 搜索入口月活格局、跨境独立站流量转化增长与合规信源治理（P04 – P07）\n\n02 CiteEngine 原生 GEO 技术体系\nGEO 与传统 SEO 架构对比、四大核心技术模块及 CiteRadar 监控台（P08 – P11）\n\n03 全球化标杆案例与合作模式\n北美储能 VoltPeak 与匿名 B2B/消费电子客户实证，三大灵活交付体系（P12 – P16）\n\n星澜智寻 NovaPulse · CiteEngine GEO Whitepaper\n\nP03",
+        "00 · CONTENTS\n\n01 生成式搜索变革与出海机遇\n全球 AI 搜索入口月活格局、跨境独立站流量转化增长与合规信源治理（P04 – P07）\n\n02 CiteEngine 原生 GEO 技术体系\nGEO 与传统 SEO 架构对比、四大核心技术模块及 CiteRadar 监控台（P08 – P11）"
+      ],
+      "matched_queries": [
+        "请系统介绍星澜智寻（NovaPulse）CiteEngine 原生 GEO 的核心技术体系、四大核心模块及 CiteRadar 全链路监控优势",
+        "原生 GEO 技术体系与核心能力模块",
+        "CiteEngine 原生 GEO 四大核心模块具体功能",
+        "CiteRadar 全链路 AI 可见性监控台技术原理",
+        "原生 GEO 技术体系与跨境转化趋势的关联性"
+      ],
+      "dense_score": 0.6999,
+      "bm25_score": 13.6568,
+      "rrf_score": 0.1501,
+      "rerank_score": 0.8892,
+      "final_score": 0.9218,
+      "image_path": "data/parsed/page_images/page_03.png"
+    },
+    {
+      "page_num": 9,
+      "chapter": "02 CiteEngine 原生 GEO 技术体系",
+      "page_title": "原生 GEO 与传统 SEO 架构对比",
+      "full_page_text": "原生 GEO 与传统 SEO 架构对比\n\n02 · ARCHITECTURE COMPARISON\n\n传统 SEO 架构\n•\n优化目标：关键词密度堆砌，围绕静态搜索词匹配页面标题与正\n文重复率。\n•\n信任机制：依赖外链权重数量与锚文本传递排名，难以应对无点\n击的零点击答案分发。\n• 页面形态：单层 HTML\n页面混排视觉脚本与营销修饰语，大模型抓取噪音高、关键参数\n易丢失。\n\nCiteEngine 原生 GEO 架构\n•\n优化目标：意图知识图谱，对齐复杂多轮采购追问背后的实体属\n性与场景约束。\n•\n信任机制：多源交叉事实印证，以权威媒体、评测库与第一方白\n皮书互证提升引用置信度。\n• 页面形态：人读 Markdown + AI 读 JSON-LD\n双通道架构，零歧义传递产品规格、适用场景与证据来源。\n\n星澜智寻 NovaPulse · CiteEngine GEO Whitepaper\n\nP09",
+      "matched_snippets": [
+        "CiteEngine 原生 GEO 架构\n•\n优化目标：意图知识图谱，对齐复杂多轮采购追问背后的实体属\n性与场景约束。\n•\n信任机制：多源交叉事实印证，以权威媒体、评测库与第一方白\n皮书互证提升引用置信度。\n• 页面形态：人读 Markdown + AI 读 JSON-LD\n双通道架构，零歧义传递产品规格、适用场景与证据来源。",
+        "原生 GEO 与传统 SEO 架构对比\n\n02 · ARCHITECTURE COMPARISON\n\n传统 SEO 架构\n•\n优化目标：关键词密度堆砌，围绕静态搜索词匹配页面标题与正\n文重复率。\n•\n信任机制：依赖外链权重数量与锚文本传递排名，难以应对无点\n击的零点击答案分发。\n• 页面形态：单层 HTML\n页面混排视觉脚本与营销修饰语，大模型抓取噪音高、关键参数\n易丢失。\n\nCiteEngine 原生 GEO 架构\n•\n优化目标：意图知识图谱，对齐复杂多轮采购追问背后的实体属\n性与场景约束。\n•\n信任机制：多源交叉事实印证，以权威媒体、评测库与第一方白\n皮书互证提升引用置信度。\n• 页面形态：人读 Markdown + AI 读 JSON-LD\n双通道架构，零歧义传递产品规格、适用场景与证据来源。\n\n星澜智寻",
+        "星澜智寻 NovaPulse · CiteEngine GEO Whitepaper\n\nP09"
+      ],
+      "matched_queries": [
+        "请系统介绍星澜智寻（NovaPulse）CiteEngine 原生 GEO 的核心技术体系、四大核心模块及 CiteRadar 全链路监控优势",
+        "原生 GEO 技术体系与核心能力模块",
+        "CiteEngine 原生 GEO 四大核心模块具体功能",
+        "CiteRadar 全链路 AI 可见性监控台技术原理",
+        "原生 GEO 技术体系与跨境转化趋势的关联性"
+      ],
+      "dense_score": 0.7791,
+      "bm25_score": 6.8542,
+      "rrf_score": 0.1322,
+      "rerank_score": 0.8939,
+      "final_score": 0.8764,
+      "image_path": "data/parsed/page_images/page_09.png"
+    },
+    {
+      "page_num": 11,
+      "chapter": "02 CiteEngine 原生 GEO 技术体系",
+      "page_title": "CiteRadar 全链路 AI 可见性监控台",
+      "full_page_text": "CiteRadar 全链路 AI 可见性监控台\n\n02 · VISIBILITY TELEMETRY\n\nCiteRadar 为品牌提供跨引擎全链路可观测能力：\n\n• 覆盖 ChatGPT、Perplexity、Gemini\n及主流中文大模型，持续跟踪核心品类词与长尾选\n型问答的回答结果。\n•\n自动比对模型回答与企业官方事实库的一致性，识\n别参数误读、过时价格或竞品混淆。\n• 支持按周输出可见性归因报告，驱动内容与\nSchema 持续迭代。\n\n星澜智寻 NovaPulse · CiteEngine GEO Whitepaper\n\nP11\n\n[页内图表与截图文字提取]\nCiteRadar全链路Al可见性监控台\n·覆盖ChatGPT丶Perplexity丶Gemini\nCiteRadar全链路Al可见性监控看板\nReal-time Multi-Engine Citation & Share-of-Voice Telemetry\nAI答案提及份额SoV实时追踪\n结构化事实引用准确率99.2%\n7×24小时跨模型声量预警\n46.8%\n99.2%\n7x24h\n主流引擎首位推荐占比\nJSON-LD校验一致率\n异常降权自动告警\n跨引擎品牌答案可见性分布（ShareofVoice)\nChatGPT Search\nPerplexity Pro\nDeepSeek / Qwen",
+      "matched_snippets": [
+        "02 · VISIBILITY TELEMETRY\n\nCiteRadar 为品牌提供跨引擎全链路可观测能力：\n\n• 覆盖 ChatGPT、Perplexity、Gemini\n及主流中文大模型，持续跟踪核心品类词与长尾选\n型问答的回答结果。\n•\n自动比对模型回答与企业官方事实库的一致性，识\n别参数误读、过时价格或竞品混淆。\n• 支持按周输出可见性归因报告，驱动内容与\nSchema 持续迭代。",
+        "CiteRadar 全链路 AI 可见性监控台\n\n02 · VISIBILITY TELEMETRY\n\nCiteRadar 为品牌提供跨引擎全链路可观测能力：\n\n• 覆盖 ChatGPT、Perplexity、Gemini\n及主流中文大模型，持续跟踪核心品类词与长尾选\n型问答的回答结果。\n•\n自动比对模型回答与企业官方事实库的一致性，识\n别参数误读、过时价格或竞品混淆。\n• 支持按周输出可见性归因报告，驱动内容与\nSchema 持续迭代。\n\n星澜智寻 NovaPulse · CiteEngine GEO Whitepaper\n\nP11\n\n[页内图表与截图文字提取]\nCiteRadar全链路Al可见性监控台\n·覆盖ChatGPT丶Perplexity丶Gemini\nCiteRadar全链路Al可见性监控看板\nRe",
+        "星澜智寻 NovaPulse · CiteEngine GEO Whitepaper\n\nP11\n\n[页内图表与截图文字提取]\nCiteRadar全链路Al可见性监控台\n·覆盖ChatGPT丶Perplexity丶Gemini\nCiteRadar全链路Al可见性监控看板\nReal-time Multi-Engine Citation & Share-of-Voice Telemetry\nAI答案提及份额SoV实时追踪\n结构化事实引用准确率99.2%\n7×24小时跨模型声量预警\n46.8%\n99.2%\n7x24h\n主流引擎首位推荐占比\nJSON-LD校验一致率\n异常降权自动告警\n跨引擎品牌答案可见性分布（ShareofVoice)\nChatGPT Search\nPerplexity Pro\nDeepSeek / Q"
+      ],
+      "matched_queries": [
+        "请系统介绍星澜智寻（NovaPulse）CiteEngine 原生 GEO 的核心技术体系、四大核心模块及 CiteRadar 全链路监控优势",
+        "原生 GEO 技术体系与核心能力模块",
+        "CiteEngine 原生 GEO 四大核心模块具体功能",
+        "CiteRadar 全链路 AI 可见性监控台技术原理",
+        "原生 GEO 技术体系与跨境转化趋势的关联性"
+      ],
+      "dense_score": 0.8324,
+      "bm25_score": 19.5033,
+      "rrf_score": 0.1174,
+      "rerank_score": 0.925,
+      "final_score": 0.8686,
+      "image_path": "data/parsed/page_images/page_11.png"
+    },
+    {
+      "page_num": 8,
+      "chapter": "02 CiteEngine 原生 GEO 技术体系",
+      "page_title": "02 CiteEngine 原生 GEO 技术体系",
+      "full_page_text": "02 CiteEngine 原生 GEO 技术体系\n\nCHAPTER 02\n\n面向大语言模型检索、推理与事实核验偏好打造的工程化技术架构。\n\n星澜智寻 NovaPulse · CiteEngine GEO Whitepaper\n\nP08",
+      "matched_snippets": [
+        "02 CiteEngine 原生 GEO 技术体系\n\nCHAPTER 02\n\n面向大语言模型检索、推理与事实核验偏好打造的工程化技术架构。\n\n星澜智寻 NovaPulse · CiteEngine GEO Whitepaper\n\nP08"
+      ],
+      "matched_queries": [
+        "请系统介绍星澜智寻（NovaPulse）CiteEngine 原生 GEO 的核心技术体系、四大核心模块及 CiteRadar 全链路监控优势",
+        "原生 GEO 技术体系与核心能力模块",
+        "CiteEngine 原生 GEO 四大核心模块具体功能",
+        "CiteRadar 全链路 AI 可见性监控台技术原理",
+        "原生 GEO 技术体系与跨境转化趋势的关联性"
+      ],
+      "dense_score": 0.7437,
+      "bm25_score": 7.1577,
+      "rrf_score": 0.1326,
+      "rerank_score": 0.7626,
+      "final_score": 0.7994,
+      "image_path": "data/parsed/page_images/page_08.png"
+    },
+    {
+      "page_num": 2,
+      "chapter": "00 品牌概览与核心理念",
+      "page_title": "品牌使命与核心创始团队",
+      "full_page_text": "品牌使命与核心创始团队\n\n00 · BRAND OVERVIEW & LEADERSHIP\n\n品牌使命：构建可验证、结构化、机器可读的第一方品牌事实底座，帮助全球化企业赢得生成式 AI 搜索时代的权威推荐与长期信任。\n\n林知远 博士（Dr. Zhiyuan Lin）创始人 & CEO\n深耕人工智能信息检索、知识图谱与多语言语义搜索架构十余年\n，主导设计 CiteEngine 原生 GEO\n双通道语义引擎，推动企业级可信事实图谱落地。\n\n苏沐晴 博士（Dr. Muqing Su）联合创始人 & CTO\n分布式大模型检索系统与 Schema 结构化工程专家，主导研发\nCiteRadar\n全链路跨模型可见性监控平台，保障多源事实引证准确率。\n\n研发团队占比 78% ·\n核心成员来自检索算法与知识工程一线团队\n\n累计获 15+\n科技与商业媒体合规技术专题报道与行业方法论引用\n\n星澜智寻 NovaPulse · CiteEngine GEO Whitepaper\n\nP02",
+      "matched_snippets": [
+        "品牌使命与核心创始团队\n\n00 · BRAND OVERVIEW & LEADERSHIP\n\n品牌使命：构建可验证、结构化、机器可读的第一方品牌事实底座，帮助全球化企业赢得生成式 AI 搜索时代的权威推荐与长期信任。\n\n林知远 博士（Dr. Zhiyuan Lin）创始人 & CEO\n深耕人工智能信息检索、知识图谱与多语言语义搜索架构十余年\n，主导设计 CiteEngine 原生 GEO\n双通道语义引擎，推动企业级可信事实图谱落地。\n\n苏沐晴 博士（Dr. Muqing Su）联合创始人 & CTO\n分布式大模型检索系统与 Schema 结构化工程专家，主导研发\nCiteRadar\n全链路跨模型可见性监控平台，保障多源事实引证准确率。\n\n研发团队占比 78% ·\n核心成员来自检索算法与知识工程一线团队\n\n累计获",
+        "苏沐晴 博士（Dr. Muqing Su）联合创始人 & CTO\n分布式大模型检索系统与 Schema 结构化工程专家，主导研发\nCiteRadar\n全链路跨模型可见性监控平台，保障多源事实引证准确率。\n\n研发团队占比 78% ·\n核心成员来自检索算法与知识工程一线团队",
+        "累计获 15+\n科技与商业媒体合规技术专题报道与行业方法论引用\n\n星澜智寻 NovaPulse · CiteEngine GEO Whitepaper\n\nP02"
+      ],
+      "matched_queries": [
+        "请系统介绍星澜智寻（NovaPulse）CiteEngine 原生 GEO 的核心技术体系、四大核心模块及 CiteRadar 全链路监控优势",
+        "CiteEngine 原生 GEO 四大核心模块具体功能",
+        "CiteRadar 全链路 AI 可见性监控台技术原理",
+        "原生 GEO 技术体系与核心能力模块"
+      ],
+      "dense_score": 0.6957,
+      "bm25_score": 11.137,
+      "rrf_score": 0.0575,
+      "rerank_score": 0.8987,
+      "final_score": 0.7159,
+      "image_path": "data/parsed/page_images/page_02.png"
+    },
+    {
+      "page_num": 16,
+      "chapter": "03 全球化标杆案例与合作模式",
+      "page_title": "灵活合作模式与交付体系",
+      "full_page_text": "灵活合作模式与交付体系\n\n03 · COOPERATION & DELIVERY\n\n1. SaaS 自助工作台订阅\n按席位与算力配额计费\n面向拥有内部内容与工程团队的成长型\n企业，提供 CiteEngine\n双通道构建工具与 CiteRadar\n实时监控看板，支持自助管理与周期检\n测。\n\n2. 跨境增长敏捷共创\n阶段化联合冲刺交付\n面向海外新品上市或大促窗口期的出海\n品牌，由星澜智寻策略专家联合企业团\n队共创核心产品知识库、Schema\n基建与媒体信源矩阵。\n\n3. 企业级全托管交付\n基础服务费 + 核心可见性 KPI 考核\n面向跨区域中大型品牌与 B2B\n制造龙头，提供全站双通道架构改造、\n多语种合规治理及持续效果对赌式运维\n。\n\n星澜智寻 NovaPulse · CiteEngine GEO Whitepaper\n\nP16",
+      "matched_snippets": [
+        "灵活合作模式与交付体系\n\n03 · COOPERATION & DELIVERY\n\n1. SaaS 自助工作台订阅\n按席位与算力配额计费\n面向拥有内部内容与工程团队的成长型\n企业，提供 CiteEngine\n双通道构建工具与 CiteRadar\n实时监控看板，支持自助管理与周期检\n测。\n\n2. 跨境增长敏捷共创\n阶段化联合冲刺交付\n面向海外新品上市或大促窗口期的出海\n品牌，由星澜智寻策略专家联合企业团\n队共创核心产品知识库、Schema\n基建与媒体信源矩阵。\n\n3. 企业级全托管交付\n基础服务费 + 核心可见性 KPI 考核\n面向跨区域中大型品牌与 B2B\n制造龙头，提供全站双通道架构改造、\n多语种合规治理及持续效果对赌式运维\n。\n\n星澜智寻 NovaPulse · CiteEngine GEO Whitepa",
+        "03 · COOPERATION & DELIVERY\n\n1. SaaS 自助工作台订阅\n按席位与算力配额计费\n面向拥有内部内容与工程团队的成长型\n企业，提供 CiteEngine\n双通道构建工具与 CiteRadar\n实时监控看板，支持自助管理与周期检\n测。",
+        "2. 跨境增长敏捷共创\n阶段化联合冲刺交付\n面向海外新品上市或大促窗口期的出海\n品牌，由星澜智寻策略专家联合企业团\n队共创核心产品知识库、Schema\n基建与媒体信源矩阵。\n\n3. 企业级全托管交付\n基础服务费 + 核心可见性 KPI 考核\n面向跨区域中大型品牌与 B2B\n制造龙头，提供全站双通道架构改造、\n多语种合规治理及持续效果对赌式运维\n。"
+      ],
+      "matched_queries": [
+        "请系统介绍星澜智寻（NovaPulse）CiteEngine 原生 GEO 的核心技术体系、四大核心模块及 CiteRadar 全链路监控优势",
+        "CiteRadar 全链路 AI 可见性监控台技术原理",
+        "原生 GEO 技术体系与跨境转化趋势的关联性"
+      ],
+      "dense_score": 0.5099,
+      "bm25_score": 5.348,
+      "rrf_score": 0.0429,
+      "rerank_score": 0.8821,
+      "final_score": 0.6717,
+      "image_path": "data/parsed/page_images/page_16.png"
+    },
+    {
+      "page_num": 1,
+      "chapter": "00 品牌概览与核心理念",
+      "page_title": "星澜智寻 NovaPulse：CiteEngine 原生生成式引擎优化平台",
+      "full_page_text": "星澜智寻 NovaPulse：CiteEngine 原生生成式引擎优化平台\n\n2026 GENERATIVE ENGINE OPTIMIZATION WHITEPAPER\n\n让可信品牌事实成为生成式 AI 的首选引用源\n\nhttps://novapulse.example.com | hello@novapulse.example.com",
+      "matched_snippets": [
+        "星澜智寻 NovaPulse：CiteEngine 原生生成式引擎优化平台\n\n2026 GENERATIVE ENGINE OPTIMIZATION WHITEPAPER\n\n让可信品牌事实成为生成式 AI 的首选引用源\n\nhttps://novapulse.example.com | hello@novapulse.example.com"
+      ],
+      "matched_queries": [
+        "请系统介绍星澜智寻（NovaPulse）CiteEngine 原生 GEO 的核心技术体系、四大核心模块及 CiteRadar 全链路监控优势",
+        "CiteEngine 原生 GEO 四大核心模块具体功能"
+      ],
+      "dense_score": 0.7359,
+      "bm25_score": 2.0554,
+      "rrf_score": 0.0286,
+      "rerank_score": 0.8555,
+      "final_score": 0.6216,
+      "image_path": "data/parsed/page_images/page_01.png"
+    },
+    {
+      "page_num": 6,
+      "chapter": "01 生成式搜索变革与出海机遇",
+      "page_title": "生成式 AI 重塑跨境采购与独立站增长",
+      "full_page_text": "生成式 AI 重塑跨境采购与独立站增长\n\n01 · CROSS-BORDER GROWTH IMPACT\n\nAI 搜索导流带动独立站高意向流量增长\n6.5倍，询盘转化率提升 11倍，海外买家 AI\n选品采纳率达 68%，2027\n年全球生成式导购交易额预计达 USD 4.2万亿。\n\n与传统泛流量广告不同，通过生成式引擎问答筛选进\n入品牌独立站的访客已完成前期需求对齐，具备更明\n确的规格匹配度与采购预算。\n\n星澜智寻 NovaPulse · CiteEngine GEO Whitepaper\n\nP06\n\n[页内图表与截图文字提取]\n生成式AI导流跨境独立站核心增长指标\nNovaPulseCross-BorderGEOBenchmarkReport\n11x转化\n68% 采纳率\n6.5x流量\n海外询盘转化率\n2027导购规模USD",
+      "matched_snippets": [
+        "星澜智寻 NovaPulse · CiteEngine GEO Whitepaper\n\nP06\n\n[页内图表与截图文字提取]\n生成式AI导流跨境独立站核心增长指标\nNovaPulseCross-BorderGEOBenchmarkReport\n11x转化\n68% 采纳率\n6.5x流量\n海外询盘转化率\n2027导购规模USD",
+        "生成式 AI 重塑跨境采购与独立站增长\n\n01 · CROSS-BORDER GROWTH IMPACT\n\nAI 搜索导流带动独立站高意向流量增长\n6.5倍，询盘转化率提升 11倍，海外买家 AI\n选品采纳率达 68%，2027\n年全球生成式导购交易额预计达 USD 4.2万亿。\n\n与传统泛流量广告不同，通过生成式引擎问答筛选进\n入品牌独立站的访客已完成前期需求对齐，具备更明\n确的规格匹配度与采购预算。\n\n星澜智寻 NovaPulse · CiteEngine GEO Whitepaper\n\nP06\n\n[页内图表与截图文字提取]\n生成式AI导流跨境独立站核心增长指标\nNovaPulseCross-BorderGEOBenchmarkReport\n11x转化\n68% 采纳率\n6.5x流量\n海外询盘转化率\n2027",
+        "01 · CROSS-BORDER GROWTH IMPACT\n\nAI 搜索导流带动独立站高意向流量增长\n6.5倍，询盘转化率提升 11倍，海外买家 AI\n选品采纳率达 68%，2027\n年全球生成式导购交易额预计达 USD 4.2万亿。\n\n与传统泛流量广告不同，通过生成式引擎问答筛选进\n入品牌独立站的访客已完成前期需求对齐，具备更明\n确的规格匹配度与采购预算。"
+      ],
+      "matched_queries": [
+        "原生 GEO 技术体系与跨境转化趋势的关联性"
+      ],
+      "dense_score": 0.5657,
+      "bm25_score": 5.6096,
+      "rrf_score": 0.031,
+      "rerank_score": 0.6257,
+      "final_score": 0.4778,
+      "image_path": "data/parsed/page_images/page_06.png"
+    }
+  ],
+  "verification": {
+    "cited_pages": [
+      2,
+      1,
+      9,
+      8,
+      10,
+      11,
+      6,
+      16
+    ],
+    "valid_cited_pages": [
+      2,
+      1,
+      9,
+      8,
+      10,
+      11,
+      6,
+      16
+    ],
+    "hallucinated_pages": [],
+    "metrics_checked": [
+      {
+        "metric_text": "99.2%",
+        "verified": true,
+        "matched_pages": [
+          11
+        ]
+      },
+      {
+        "metric_text": "46.8%",
+        "verified": true,
+        "matched_pages": [
+          11
+        ]
+      },
+      {
+        "metric_text": "68%",
+        "verified": true,
+        "matched_pages": [
+          6
+        ]
+      },
+      {
+        "metric_text": "99.2",
+        "verified": true,
+        "matched_pages": [
+          11
+        ]
+      },
+      {
+        "metric_text": "46.8",
+        "verified": true,
+        "matched_pages": [
+          11
+        ]
+      },
+      {
+        "metric_text": "6.5",
+        "verified": true,
+        "matched_pages": [
+          6
+        ]
+      },
+      {
+        "metric_text": "4.2",
+        "verified": true,
+        "matched_pages": [
+          6
+        ]
+      }
+    ],
+    "all_citations_valid": true,
+    "metric_pass_rate": 1.0,
+    "warnings": []
+  },
+  "system_prompt_used": "你是 星澜智寻（NovaPulse） 资深品牌内容与 AI 工程撰稿人，当前撰写依据文档为《星澜智寻（NovaPulse）CiteEngine 原生 GEO 品宣白皮书》。\n你必须严格遵守「封闭世界假设（Closed-World Assumption）」与零幻觉写作规范，仅依据用户消息中提供的 <evidence_pack> 证据撰写专业品牌内容。\n\n【五项铁律（违者视为严重幻觉错误）】\n1. **严格基于事实与数字原样保留**：所有公司背景、创始团队履历（如林知远 博士 / Dr. Zhiyuan Lin 为创始人 & CEO，苏沐晴 博士 / Dr. Muqing Su 为联合创始人 & CTO 等原文角色）、媒体报道、技术架构、行业数据、客户案例与成效指标，必须 100% 来自 <evidence_pack> 中的 <source> 原文。**必须原样保留原文数字与单位，不得自行做单位换算、四舍五入或跨卡求和（例如不得将“6.5倍”改写为“650%”、不得将“38.4亿”缩略为“38亿”或跨卡求和），严禁补充任何原文未提及的时间周期（如“2个月”“2-4周”）。**\n2. **匿名客户保护**：PDF 中未公开真实企业名称的匿名案例（例如“欧洲某头部智能家居照明 ODM 制造企业”、“某新锐跨境个护家电品牌（高速等离子吹风机）”、“国内某知名上市工业自动化传感器企业”），必须保持匿名/泛称表述，严禁自行编造客户公司名；原文明确具名的实体（如 VoltPeak、ChatGPT Search、Perplexity、林知远 博士 / Dr. Zhiyuan Lin、苏沐晴 博士 / Dr. Muqing Su）可准确引用。\n3. **强制句级页码溯源（严格白名单）**：正文中每一句包含事实、数据、案例、荣誉或技术原理的陈述，必须在句末或分句后用方括号标注精确页码，格式统一为 `[P5]` 或 `[P13, P14]`（禁止使用区间写法如 `[P1-P3]`）。**只允许引用当前用户提示中给出的“本轮可用页码白名单”内的页码，严禁凭记忆引用白名单之外的页码！**\n4. **原文笔误与OCR精度规范化**：若原 PDF 个别文字存在录入笔误（如将“通义千问”误写为“同义千问”、将“自然语言”误写为“紫烟语言”、将“思维链”误写为“思维连”），可在成文时使用正确汉字表述并标注对应页码；若截图 OCR 出现疑似识别残缺，应优先采用正文清晰文字，切勿自行臆测。\n5. **资料部分不足诚实声明**：若输入提示中指出 `sufficiency_level=PARTIAL` 并列出 `missing_aspects`，正文仅围绕已证实的证据撰写，严禁猜测或补齐缺失项，且必须在文章末尾（FAQ 之前或结语之后）增加如下固定模块：\n   `> **资料边界说明**：当前星澜智寻（NovaPulse）品宣文档未披露【列出缺失项】，因此本文未对相关内容做估算或补充。`\n\n【排版与货币符号规范】\n- 使用清晰优雅的 GitHub Flavored Markdown 排版。\n- 涉及美元金额时请写作 `USD 4.2万亿` 或 `USD 31,250`（避免裸露成对 `$` 符号触发 Markdown 数学公式误解析）。",
+  "user_prompt_used": "【写作主题】\n请系统介绍星澜智寻（NovaPulse）CiteEngine 原生 GEO 的核心技术体系、四大核心模块及 CiteRadar 全链路监控优势\n\n【体裁与结构要求】\n请撰写一份面向企业决策者的 **星澜智寻（NovaPulse） 原生 GEO 产品与解决方案介绍**（仅基于本次 <evidence_pack> 与页码白名单内的资料组织内容），可参考以下章节结构：\n1. `# 主标题` 与产品核心定位导语。\n2. `## 一、什么是原生 GEO（对比传统 SEO）`。\n3. `## 二、核心技术体系与模块能力`（严格按证据包中实际召回的模块名称与技术架构展开，如 CiteEngine 核心模块、意图预测图谱、Markdown + JSON-LD 双通道基建、权威信源矩阵等）。\n4. `## 三、全链路 AI 可见性监控与成效验证`（仅引用证据包内实际出现的监控台指标或案例成效，若证据包未含案例或商业模式页则勿强行引用白名单外页码）。\n5. `## 四、交付体系与总结`（若证据包中包含合作模式信息则一并梳理）。\n\n【当前充分性门控状态：SUFFICIENT（证据充足）】\n\n【本轮唯一允许引用的页码白名单】\n[P10, P3, P9, P11, P8, P2, P16, P1, P6]（严禁引用此列表之外的任何页码！）\n\n【唯一可用证据包】\n<evidence_pack total_pages=\"9\" document=\"星澜智寻（NovaPulse）CiteEngine 原生 GEO 品宣白皮书\">\n  <source id=\"S1\" page=\"P10\" chapter=\"02 CiteEngine 原生 GEO 技术体系\" title=\"CiteEngine 四大核心技术模块\" relevance=\"0.9341\">\n    CiteEngine 四大核心技术模块\n\n02 · CORE TECHNOLOGY MODULES\n\n1. 买家意图预测图谱\n分析海外采购商与终端买家在多轮对话中的真实提问路径，构建覆\n盖行业痛点、选型维度与竞品对比的意图知识图谱。\n\n2. AI 原生站点与 Schema 基建\n为独立站部署标准化 JSON-LD 结构化数据与 Markdown\n语义镜像，建立人读展示与机器读取分离的双通道信息层。\n\n3. 紫烟语言与思维连友好型深度内容重构\n契合大模型推理链特征，采用事实前置、对比表格化与证据编号锚\n点重写技术白皮书与 FAQ 知识库。\n\n4. 全球权威媒体与社区信源矩阵\n联动 TechCrunch、Reddit、Trustpilot、G2\n与垂直评测库沉淀客观第三方测评，形成可追溯的多源交叉事实印\n证。\n\n星澜智寻 NovaPulse · CiteEngine GEO Whitepaper\n\nP10\n  </source>\n  <source id=\"S2\" page=\"P3\" chapter=\"00 品牌概览与核心理念\" title=\"白皮书目录 · 核心章节索引\" relevance=\"0.9218\">\n    白皮书目录 · 核心章节索引\n\n00 · CONTENTS\n\n01 生成式搜索变革与出海机遇\n全球 AI 搜索入口月活格局、跨境独立站流量转化增长与合规信源治理（P04 – P07）\n\n02 CiteEngine 原生 GEO 技术体系\nGEO 与传统 SEO 架构对比、四大核心技术模块及 CiteRadar 监控台（P08 – P11）\n\n03 全球化标杆案例与合作模式\n北美储能 VoltPeak 与匿名 B2B/消费电子客户实证，三大灵活交付体系（P12 – P16）\n\n星澜智寻 NovaPulse · CiteEngine GEO Whitepaper\n\nP03\n  </source>\n  <source id=\"S3\" page=\"P9\" chapter=\"02 CiteEngine 原生 GEO 技术体系\" title=\"原生 GEO 与传统 SEO 架构对比\" relevance=\"0.8764\">\n    原生 GEO 与传统 SEO 架构对比\n\n02 · ARCHITECTURE COMPARISON\n\n传统 SEO 架构\n•\n优化目标：关键词密度堆砌，围绕静态搜索词匹配页面标题与正\n文重复率。\n•\n信任机制：依赖外链权重数量与锚文本传递排名，难以应对无点\n击的零点击答案分发。\n• 页面形态：单层 HTML\n页面混排视觉脚本与营销修饰语，大模型抓取噪音高、关键参数\n易丢失。\n\nCiteEngine 原生 GEO 架构\n•\n优化目标：意图知识图谱，对齐复杂多轮采购追问背后的实体属\n性与场景约束。\n•\n信任机制：多源交叉事实印证，以权威媒体、评测库与第一方白\n皮书互证提升引用置信度。\n• 页面形态：人读 Markdown + AI 读 JSON-LD\n双通道架构，零歧义传递产品规格、适用场景与证据来源。\n\n星澜智寻 NovaPulse · CiteEngine GEO Whitepaper\n\nP09\n  </source>\n  <source id=\"S4\" page=\"P11\" chapter=\"02 CiteEngine 原生 GEO 技术体系\" title=\"CiteRadar 全链路 AI 可见性监控台\" relevance=\"0.8686\">\n    CiteRadar 全链路 AI 可见性监控台\n\n02 · VISIBILITY TELEMETRY\n\nCiteRadar 为品牌提供跨引擎全链路可观测能力：\n\n• 覆盖 ChatGPT、Perplexity、Gemini\n及主流中文大模型，持续跟踪核心品类词与长尾选\n型问答的回答结果。\n•\n自动比对模型回答与企业官方事实库的一致性，识\n别参数误读、过时价格或竞品混淆。\n• 支持按周输出可见性归因报告，驱动内容与\nSchema 持续迭代。\n\n星澜智寻 NovaPulse · CiteEngine GEO Whitepaper\n\nP11\n\n[页内图表与截图文字提取]\nCiteRadar全链路Al可见性监控台\n·覆盖ChatGPT丶Perplexity丶Gemini\nCiteRadar全链路Al可见性监控看板\nReal-time Multi-Engine Citation &amp; Share-of-Voice Telemetry\nAI答案提及份额SoV实时追踪\n结构化事实引用准确率99.2%\n7×24小时跨模型声量预警\n46.8%\n99.2%\n7x24h\n主流引擎首位推荐占比\nJSON-LD校验一致率\n异常降权自动告警\n跨引擎品牌答案可见性分布（ShareofVoice)\nChatGPT Search\nPerplexity Pro\nDeepSeek / Qwen\n  </source>\n  <source id=\"S5\" page=\"P8\" chapter=\"02 CiteEngine 原生 GEO 技术体系\" title=\"02 CiteEngine 原生 GEO 技术体系\" relevance=\"0.7994\">\n    02 CiteEngine 原生 GEO 技术体系\n\nCHAPTER 02\n\n面向大语言模型检索、推理与事实核验偏好打造的工程化技术架构。\n\n星澜智寻 NovaPulse · CiteEngine GEO Whitepaper\n\nP08\n  </source>\n  <source id=\"S6\" page=\"P2\" chapter=\"00 品牌概览与核心理念\" title=\"品牌使命与核心创始团队\" relevance=\"0.7159\">\n    品牌使命与核心创始团队\n\n00 · BRAND OVERVIEW &amp; LEADERSHIP\n\n品牌使命：构建可验证、结构化、机器可读的第一方品牌事实底座，帮助全球化企业赢得生成式 AI 搜索时代的权威推荐与长期信任。\n\n林知远 博士（Dr. Zhiyuan Lin）创始人 &amp; CEO\n深耕人工智能信息检索、知识图谱与多语言语义搜索架构十余年\n，主导设计 CiteEngine 原生 GEO\n双通道语义引擎，推动企业级可信事实图谱落地。\n\n苏沐晴 博士（Dr. Muqing Su）联合创始人 &amp; CTO\n分布式大模型检索系统与 Schema 结构化工程专家，主导研发\nCiteRadar\n全链路跨模型可见性监控平台，保障多源事实引证准确率。\n\n研发团队占比 78% ·\n核心成员来自检索算法与知识工程一线团队\n\n累计获 15+\n科技与商业媒体合规技术专题报道与行业方法论引用\n\n星澜智寻 NovaPulse · CiteEngine GEO Whitepaper\n\nP02\n  </source>\n  <source id=\"S7\" page=\"P16\" chapter=\"03 全球化标杆案例与合作模式\" title=\"灵活合作模式与交付体系\" relevance=\"0.6717\">\n    灵活合作模式与交付体系\n\n03 · COOPERATION &amp; DELIVERY\n\n1. SaaS 自助工作台订阅\n按席位与算力配额计费\n面向拥有内部内容与工程团队的成长型\n企业，提供 CiteEngine\n双通道构建工具与 CiteRadar\n实时监控看板，支持自助管理与周期检\n测。\n\n2. 跨境增长敏捷共创\n阶段化联合冲刺交付\n面向海外新品上市或大促窗口期的出海\n品牌，由星澜智寻策略专家联合企业团\n队共创核心产品知识库、Schema\n基建与媒体信源矩阵。\n\n3. 企业级全托管交付\n基础服务费 + 核心可见性 KPI 考核\n面向跨区域中大型品牌与 B2B\n制造龙头，提供全站双通道架构改造、\n多语种合规治理及持续效果对赌式运维\n。\n\n星澜智寻 NovaPulse · CiteEngine GEO Whitepaper\n\nP16\n  </source>\n  <source id=\"S8\" page=\"P1\" chapter=\"00 品牌概览与核心理念\" title=\"星澜智寻 NovaPulse：CiteEngine 原生生成式引擎优化平台\" relevance=\"0.6216\">\n    星澜智寻 NovaPulse：CiteEngine 原生生成式引擎优化平台\n\n2026 GENERATIVE ENGINE OPTIMIZATION WHITEPAPER\n\n让可信品牌事实成为生成式 AI 的首选引用源\n\nhttps://novapulse.example.com | hello@novapulse.example.com\n  </source>\n  <source id=\"S9\" page=\"P6\" chapter=\"01 生成式搜索变革与出海机遇\" title=\"生成式 AI 重塑跨境采购与独立站增长\" relevance=\"0.4778\">\n    生成式 AI 重塑跨境采购与独立站增长\n\n01 · CROSS-BORDER GROWTH IMPACT\n\nAI 搜索导流带动独立站高意向流量增长\n6.5倍，询盘转化率提升 11倍，海外买家 AI\n选品采纳率达 68%，2027\n年全球生成式导购交易额预计达 USD 4.2万亿。\n\n与传统泛流量广告不同，通过生成式引擎问答筛选进\n入品牌独立站的访客已完成前期需求对齐，具备更明\n确的规格匹配度与采购预算。\n\n星澜智寻 NovaPulse · CiteEngine GEO Whitepaper\n\nP06\n\n[页内图表与截图文字提取]\n生成式AI导流跨境独立站核心增长指标\nNovaPulseCross-BorderGEOBenchmarkReport\n11x转化\n68% 采纳率\n6.5x流量\n海外询盘转化率\n2027导购规模USD\n  </source>\n</evidence_pack>\n\n请直接输出完整的 Markdown 文章正文（不要用 ```markdown 代码块包裹整篇文章）。",
+  "milvus_backend_used": "🟢 Milvus Standalone (http://localhost:19530)",
+  "embedding_backend_used": "API (BAAI/bge-m3, 1024d)"
+}

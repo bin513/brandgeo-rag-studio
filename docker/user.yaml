@@ -1,0 +1,3 @@
+# Optional Milvus overrides for BrandGEO RAG local standalone deployment
+common:
+  storageType: local

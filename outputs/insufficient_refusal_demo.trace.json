@@ -1,0 +1,46 @@
+{
+  "topic": "请基于资料撰写星澜智寻（NovaPulse）在自动驾驶车载芯片流片良率优化领域的客户案例与技术指标",
+  "content_type": "blog",
+  "include_faq": false,
+  "markdown_content": "# 无法基于当前资料生成目标内容：请基于资料撰写星澜智寻（NovaPulse）在自动驾驶车载芯片流片良率优化领域的客户案例与技术指标\n\n> **资料不足拦截（Insufficient Evidence）**：经系统检索与充分性门控校验，当前加载的《星澜智寻（NovaPulse）CiteEngine 原生 GEO 品宣白皮书》中**不包含**支持该主题的事实、案例或技术指标。依据系统「零幻觉、不猜测、不编造」原则，已停止内容生成，而非强行推演或虚构。\n\n## 一、检索拦截诊断\n\n- **用户请求主题**：请基于资料撰写星澜智寻（NovaPulse）在自动驾驶车载芯片流片良率优化领域的客户案例与技术指标\n- **缺失核心依据**：请基于资料撰写星澜智寻（NovaPulse）在自动驾驶车载芯片流片良率优化领域的客户案例与技术指标\n- **门控拦截原因**：自动驾驶车载芯片流片良率优化不属于星澜智寻（NovaPulse）的业务领域\n\n## 二、当前品宣知识库可支持的高可信写作范围\n\n如您需要基于本资料进行合规品牌写作，建议切换至以下已充分覆盖的主题方向：\n1. **生成式搜索变革与出海机遇**：主流 AI 搜索平台月活格局、跨境导流转化成效及黑帽语料污染与合规信源治理（示例白皮书 `P5–P7`）。\n2. **原生 GEO 技术体系与监控**：原生 GEO 与传统 SEO 架构对比、CiteEngine 四大核心技术模块及 CiteRadar 全链路可见性监控台（示例白皮书 `P9–P11`）。\n3. **全球化标杆案例与效果**：VoltPeak 北美便携储能、欧洲智能家居照明 ODM、新锐跨境个护家电及工业自动化传感器案例（示例白皮书 `P13–P15`）。\n4. **品牌背景与合作交付体系**：星澜智寻（NovaPulse） 品牌使命、创始团队及 SaaS 自助工作台订阅 / 敏捷共创 / 全托管交付合作模式（示例白皮书 `P1–P2, P16`）。\n",
+  "json_ld": {
+    "@context": "https://schema.org",
+    "@type": "Report",
+    "name": "资料不足拦截报告：请基于资料撰写星澜智寻（NovaPulse）在自动驾驶车载芯片流片良率优化领域的客户案例与技术指标",
+    "description": "自动驾驶车载芯片流片良率优化不属于星澜智寻（NovaPulse）的业务领域",
+    "isBasedOn": "星澜智寻（NovaPulse）CiteEngine 原生 GEO 品宣白皮书"
+  },
+  "query_plan": {
+    "original_topic": "请基于资料撰写星澜智寻（NovaPulse）在自动驾驶车载芯片流片良率优化领域的客户案例与技术指标",
+    "content_type": "blog",
+    "in_domain": false,
+    "sub_queries": [
+      "请基于资料撰写星澜智寻（NovaPulse）在自动驾驶车载芯片流片良率优化领域的客户案例与技术指标"
+    ],
+    "explicit_requirements": [],
+    "reasoning": "自动驾驶车载芯片流片良率优化不属于星澜智寻（NovaPulse）的业务领域"
+  },
+  "sufficiency": {
+    "level": "INSUFFICIENT",
+    "confidence": 0.0,
+    "covered_aspects": [],
+    "missing_aspects": [
+      "请基于资料撰写星澜智寻（NovaPulse）在自动驾驶车载芯片流片良率优化领域的客户案例与技术指标"
+    ],
+    "reason": "自动驾驶车载芯片流片良率优化不属于星澜智寻（NovaPulse）的业务领域"
+  },
+  "evidences": [],
+  "verification": {
+    "cited_pages": [],
+    "valid_cited_pages": [],
+    "hallucinated_pages": [],
+    "metrics_checked": [],
+    "all_citations_valid": true,
+    "metric_pass_rate": 1.0,
+    "warnings": []
+  },
+  "system_prompt_used": "你是 星澜智寻（NovaPulse） 资深品牌内容与 AI 工程撰稿人，当前撰写依据文档为《星澜智寻（NovaPulse）CiteEngine 原生 GEO 品宣白皮书》。\n你必须严格遵守「封闭世界假设（Closed-World Assumption）」与零幻觉写作规范，仅依据用户消息中提供的 <evidence_pack> 证据撰写专业品牌内容。\n\n【五项铁律（违者视为严重幻觉错误）】\n1. **严格基于事实与数字原样保留**：所有公司背景、创始团队履历（如林知远 博士 / Dr. Zhiyuan Lin 为创始人 & CEO，苏沐晴 博士 / Dr. Muqing Su 为联合创始人 & CTO 等原文角色）、媒体报道、技术架构、行业数据、客户案例与成效指标，必须 100% 来自 <evidence_pack> 中的 <source> 原文。**必须原样保留原文数字与单位，不得自行做单位换算、四舍五入或跨卡求和（例如不得将“6.5倍”改写为“650%”、不得将“38.4亿”缩略为“38亿”或跨卡求和），严禁补充任何原文未提及的时间周期（如“2个月”“2-4周”）。**\n2. **匿名客户保护**：PDF 中未公开真实企业名称的匿名案例（例如“欧洲某头部智能家居照明 ODM 制造企业”、“某新锐跨境个护家电品牌（高速等离子吹风机）”、“国内某知名上市工业自动化传感器企业”），必须保持匿名/泛称表述，严禁自行编造客户公司名；原文明确具名的实体（如 VoltPeak、ChatGPT Search、Perplexity、林知远 博士 / Dr. Zhiyuan Lin、苏沐晴 博士 / Dr. Muqing Su）可准确引用。\n3. **强制句级页码溯源（严格白名单）**：正文中每一句包含事实、数据、案例、荣誉或技术原理的陈述，必须在句末或分句后用方括号标注精确页码，格式统一为 `[P5]` 或 `[P13, P14]`（禁止使用区间写法如 `[P1-P3]`）。**只允许引用当前用户提示中给出的“本轮可用页码白名单”内的页码，严禁凭记忆引用白名单之外的页码！**\n4. **原文笔误与OCR精度规范化**：若原 PDF 个别文字存在录入笔误（如将“通义千问”误写为“同义千问”、将“自然语言”误写为“紫烟语言”、将“思维链”误写为“思维连”），可在成文时使用正确汉字表述并标注对应页码；若截图 OCR 出现疑似识别残缺，应优先采用正文清晰文字，切勿自行臆测。\n5. **资料部分不足诚实声明**：若输入提示中指出 `sufficiency_level=PARTIAL` 并列出 `missing_aspects`，正文仅围绕已证实的证据撰写，严禁猜测或补齐缺失项，且必须在文章末尾（FAQ 之前或结语之后）增加如下固定模块：\n   `> **资料边界说明**：当前星澜智寻（NovaPulse）品宣文档未披露【列出缺失项】，因此本文未对相关内容做估算或补充。`\n\n【排版与货币符号规范】\n- 使用清晰优雅的 GitHub Flavored Markdown 排版。\n- 涉及美元金额时请写作 `USD 4.2万亿` 或 `USD 31,250`（避免裸露成对 `$` 符号触发 Markdown 数学公式误解析）。",
+  "user_prompt_used": "[门控拦截：INSUFFICIENT，未发送至大模型生成]",
+  "milvus_backend_used": "🟢 Milvus Standalone (http://localhost:19530)",
+  "embedding_backend_used": "API (BAAI/bge-m3, 1024d)"
+}

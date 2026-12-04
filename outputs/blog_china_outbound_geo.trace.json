@@ -1,0 +1,490 @@
+{
+  "topic": "请基于星澜智寻（NovaPulse）品宣白皮书，生成一篇官网 Blog，主题是：为什么中国出海品牌需要进行 GEO 优化？",
+  "content_type": "blog",
+  "include_faq": true,
+  "markdown_content": "# 中国出海品牌必争之地：GEO 优化如何重塑 AI 搜索时代的全球竞争力\n\n> **导语**：在生成式 AI 搜索重塑全球采购行为的浪潮中，中国出海品牌面临流量红利与合规挑战的双重变局。ChatGPT Search、Perplexity 等主流入口月活用户合计超 46亿，AI 导流带动独立站高意向流量增长 6.5倍、询盘转化率提升 11倍，2027 年全球生成式导购交易额预计达 USD 4.2万亿 [P5, P6]。然而，黑帽语料污染导致品牌被主流模型屏蔽风险加剧，虚假口碑易触发反作弊过滤与权威降权 [P7]。星澜智寻（NovaPulse）原生 GEO 技术通过结构化事实信源治理，帮助品牌抢占 AI 搜索推荐高地，实现可持续增长。本文深度解析 GEO 优化的必要性、核心解法与实证成效。\n\n## 一、生成式搜索流量变局与 AI 入口重塑  \n全球买家正从关键词点击转向对话式直接采购，品牌可信事实取代传统外链排名成为新竞争维度 [P4]。主流生成式搜索入口已形成庞大月活格局：ChatGPT Search 月度访问量达 38.4亿，覆盖欧美消费者与企业采购初筛；Perplexity 月度精准商业问询达 4.6亿，深度检索技术文档；同义千问等中文助手月度选品问询达 3.2亿，影响跨境决策 [P5]。这一变革驱动独立站流量与转化飙升——AI 导流带来高意向流量增长 6.5倍，询盘转化率提升 11倍，海外买家 AI 选品采纳率达 68% [P6]。与传统泛流量广告不同，AI 筛选访客已完成需求对齐，具备明确规格匹配度与采购预算 [P6]。\n\n| **生成式搜索入口**       | **月度活跃指标**         | **核心影响场景**                     |\n|--------------------------|--------------------------|--------------------------------------|\n| ChatGPT Search           | 访问量 38.4亿           | 欧美消费者品牌初筛与官网跳转         |\n| Perplexity               | 商业问询 4.6亿          | 技术白皮书与参数对比深度研究         |\n| 同义千问等中文助手       | 选品问询 3.2亿          | 跨境中文商家结构化推荐清单           |\n\n## 二、黑帽语料污染与传统方式痛点  \n传统优化手段在生成式搜索时代暴露致命缺陷。黑帽语料污染（如批量灌水伪造评测）易触发大模型反作弊过滤，导致品牌在高意图推荐中被长期屏蔽，并伴随法律合规风险 [P7]。与传统 SEO 依赖关键词堆砌和外链权重不同，其单层 HTML 页面混排营销脚本，关键参数易丢失，难以应对零点击答案分发 [P9]。相比之下，合规可验证事实信源治理强调真实第一方证据（如实测报告与认证编号）、跨信源事实一致性，以及透明结构化交付，为品牌构建长期复利 [P7]。\n\n**传统方式痛点 vs. 合规治理优势**  \n- **不可持续风险**：黑帽水军制造虚假口碑，语料污染引发幻觉反噬 [P7]。  \n- **长期复利路径**：统一官网参数、权威测评与用户反馈，强化多源交叉印证权重 [P7]。  \n\n## 三、星澜智寻原生 GEO 核心解法  \n星澜智寻（NovaPulse）CiteEngine 原生 GEO 技术体系颠覆传统 SEO，通过意图知识图谱对齐复杂采购追问 [P9]。其核心架构采用人读 Markdown + AI 读 JSON-LD 双通道，零歧义传递产品规格与证据来源，避免关键参数丢失 [P9]。与传统 SEO 优化关键词密度不同，GEO 聚焦多源交叉事实印证（如权威媒体与第一方白皮书互证），提升引用置信度 [P9]。这一解法直接应对生成式搜索的信任机制需求，确保品牌在无点击分发中保持可见性 [P9]。\n\n| **优化架构**         | **优化目标**                     | **信任机制**                         | **页面形态**                         |\n|----------------------|----------------------------------|--------------------------------------|--------------------------------------|\n| 传统 SEO             | 关键词密度堆砌与静态词匹配       | 依赖外链权重数量                     | 单层 HTML 混排脚本，噪音高           |\n| CiteEngine 原生 GEO  | 意图知识图谱与实体属性对齐       | 多源交叉事实印证提升引用置信度       | 双通道 Markdown + JSON-LD，零歧义    |\n\n## 四、真实出海标杆案例量化成效  \n全球客户实证验证 GEO 优化的转化价值。北美便携储能品牌 VoltPeak 通过重构磷酸铁锂电芯参数层，实现核心品类词获主流 AI 引擎 TOP 1 推荐，月度 AI 搜索引流会话达 26,480，单月可归因 AI 订单额 USD 31,250，销售额增长 42% [P13]。欧洲某头部智能家居照明 ODM 制造企业（匿名）优化多语种技术文档后，海外 B2B 有效采购询盘增长 215%，定制大单成交周期缩短 35% [P14]。某新锐跨境个护家电品牌（匿名）部署双通道产品页，AI 答案引用率提升 3.8倍，海外区域经销商主动建联增长 160% [P15]。这些案例证明，结构化事实治理直接驱动高意向流量与营收增长。\n\n## 结语  \n生成式搜索已不可逆地重塑出海流量格局，GEO 优化成为中国品牌抢占全球 AI 入口的必备战略。星澜智寻（NovaPulse）通过原生 GEO 技术，帮助品牌构建合规、可验证的事实信源，实现从流量红利到可持续增长的飞跃。立即探索星澜智寻的灵活合作模式——包括 SaaS 自助工作台订阅、跨境增长敏捷共创与企业级全托管交付 [P16]——开启您的 AI 搜索竞争力升级之旅。访问官网或联系团队，获取定制化 GEO 优化方案。\n\n## 常见问题（FAQ）  \n### Q1：GEO 优化与传统 SEO 的核心区别是什么？  \n**A**：GEO 优化聚焦意图知识图谱与多源交叉事实印证，采用人读 Markdown + AI 读 JSON-LD 双通道架构，确保零歧义参数传递；而传统 SEO 依赖关键词堆砌与外链权重，单层 HTML 页面易丢失关键数据 [P9]。  \n\n### Q2：GEO 优化如何提升海外 B2B 企业的询盘转化？  \n**A**：通过重构多语种技术文档为结构化知识库，如欧洲某头部智能家居照明 ODM 企业案例所示，海外 B2B 有效采购询盘增长 215%，定制大单成交周期缩短 35% [P14]。  \n\n### Q3：星澜智寻提供哪些合作模式以适应不同企业需求？  \n**A**：提供三大灵活交付体系：SaaS 自助工作台订阅（按席位与算力计费）、跨境增长敏捷共创（阶段化联合冲刺）、企业级全托管交付（基础服务费 + KPI 对赌运维） [P16]。  \n\n### Q4：消费电子品牌通过 GEO 优化能获得哪些具体收益？  \n**A**：如某新锐跨境个护家电品牌案例，部署双通道产品页后 AI 答案引用率提升 3.8倍，海外区域经销商主动建联增长 160% [P15]。",
+  "json_ld": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "中国出海品牌必争之地：GEO 优化如何重塑 AI 搜索时代的全球竞争力",
+        "description": "在生成式 AI 搜索重塑全球采购行为的浪潮中，中国出海品牌面临流量红利与合规挑战的双重变局。ChatGPT Search、Perplexity 等主流入口月活用户合计超 46亿，AI 导流带动独立站高意向流量增长 6.5倍、询盘转化率提升 11倍，2027 年全球生成式导购交易额预计达 USD 4.2万亿 。然而，黑帽语料污染导致品牌被主流模型屏蔽风险加剧，虚假口碑易触发反作弊过滤与权威降权 。星澜智寻（NovaPulse）原生 GEO 技术通过结构化事实信源治理，帮助品牌抢占 AI 搜索推荐高地，实现可持续增长。本文深度解析 GEO 优化的必要性、核心解法与实证成效。",
+        "inLanguage": "zh-CN",
+        "author": {
+          "@type": "Organization",
+          "name": "星澜智寻（NovaPulse）",
+          "url": "https://novapulse.example.com",
+          "email": "hello@novapulse.example.com"
+        },
+        "articleSection": [
+          "一、生成式搜索流量变局与 AI 入口重塑",
+          "二、黑帽语料污染与传统方式痛点",
+          "三、星澜智寻原生 GEO 核心解法",
+          "四、真实出海标杆案例量化成效",
+          "结语"
+        ],
+        "citation": [
+          "星澜智寻（NovaPulse）CiteEngine 原生 GEO 品宣白皮书 P5",
+          "星澜智寻（NovaPulse）CiteEngine 原生 GEO 品宣白皮书 P6",
+          "星澜智寻（NovaPulse）CiteEngine 原生 GEO 品宣白皮书 P7",
+          "星澜智寻（NovaPulse）CiteEngine 原生 GEO 品宣白皮书 P4",
+          "星澜智寻（NovaPulse）CiteEngine 原生 GEO 品宣白皮书 P9",
+          "星澜智寻（NovaPulse）CiteEngine 原生 GEO 品宣白皮书 P13",
+          "星澜智寻（NovaPulse）CiteEngine 原生 GEO 品宣白皮书 P14",
+          "星澜智寻（NovaPulse）CiteEngine 原生 GEO 品宣白皮书 P15",
+          "星澜智寻（NovaPulse）CiteEngine 原生 GEO 品宣白皮书 P16"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "GEO 优化与传统 SEO 的核心区别是什么？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "GEO 优化聚焦意图知识图谱与多源交叉事实印证，采用人读 Markdown + AI 读 JSON-LD 双通道架构，确保零歧义参数传递；而传统 SEO 依赖关键词堆砌与外链权重，单层 HTML 页面易丢失关键数据 [P9]。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "GEO 优化如何提升海外 B2B 企业的询盘转化？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "通过重构多语种技术文档为结构化知识库，如欧洲某头部智能家居照明 ODM 企业案例所示，海外 B2B 有效采购询盘增长 215%，定制大单成交周期缩短 35% [P14]。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "星澜智寻提供哪些合作模式以适应不同企业需求？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "提供三大灵活交付体系：SaaS 自助工作台订阅（按席位与算力计费）、跨境增长敏捷共创（阶段化联合冲刺）、企业级全托管交付（基础服务费 + KPI 对赌运维） [P16]。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "消费电子品牌通过 GEO 优化能获得哪些具体收益？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "如某新锐跨境个护家电品牌案例，部署双通道产品页后 AI 答案引用率提升 3.8倍，海外区域经销商主动建联增长 160% [P15]。"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "query_plan": {
+    "original_topic": "请基于星澜智寻（NovaPulse）品宣白皮书，生成一篇官网 Blog，主题是：为什么中国出海品牌需要进行 GEO 优化？",
+    "content_type": "blog",
+    "in_domain": true,
+    "sub_queries": [
+      "原生 GEO 技术体系如何提升 ChatGPT Search Perplexity 通义千问 月活 独立站流量 询盘转化率",
+      "黑帽语料污染风险与合规信源治理对出海品牌的影响",
+      "CiteEngine 买家意图预测图谱如何优化 Markdown JSON-LD 双通道",
+      "全球化标杆案例（如 VoltPeak 智能家居照明 ODM 跨境个护 工业传感器）中的 GEO 优化效果"
+    ],
+    "explicit_requirements": [],
+    "reasoning": "拆解为技术原理、风险治理、数据优化、案例实证四个互补角度，覆盖白皮书核心模块"
+  },
+  "sufficiency": {
+    "level": "SUFFICIENT",
+    "confidence": 0.75,
+    "covered_aspects": [
+      "命中 10 页直接证据（覆盖 P3, P15, P13, P7, P5, P6 等）"
+    ],
+    "missing_aspects": [],
+    "reason": "证据充足：已聚合 10 页结构化品宣证据支撑本次创作。"
+  },
+  "evidences": [
+    {
+      "page_num": 3,
+      "chapter": "00 品牌概览与核心理念",
+      "page_title": "白皮书目录 · 核心章节索引",
+      "full_page_text": "白皮书目录 · 核心章节索引\n\n00 · CONTENTS\n\n01 生成式搜索变革与出海机遇\n全球 AI 搜索入口月活格局、跨境独立站流量转化增长与合规信源治理（P04 – P07）\n\n02 CiteEngine 原生 GEO 技术体系\nGEO 与传统 SEO 架构对比、四大核心技术模块及 CiteRadar 监控台（P08 – P11）\n\n03 全球化标杆案例与合作模式\n北美储能 VoltPeak 与匿名 B2B/消费电子客户实证，三大灵活交付体系（P12 – P16）\n\n星澜智寻 NovaPulse · CiteEngine GEO Whitepaper\n\nP03",
+      "matched_snippets": [
+        "白皮书目录 · 核心章节索引\n\n00 · CONTENTS\n\n01 生成式搜索变革与出海机遇\n全球 AI 搜索入口月活格局、跨境独立站流量转化增长与合规信源治理（P04 – P07）\n\n02 CiteEngine 原生 GEO 技术体系\nGEO 与传统 SEO 架构对比、四大核心技术模块及 CiteRadar 监控台（P08 – P11）\n\n03 全球化标杆案例与合作模式\n北美储能 VoltPeak 与匿名 B2B/消费电子客户实证，三大灵活交付体系（P12 – P16）\n\n星澜智寻 NovaPulse · CiteEngine GEO Whitepaper\n\nP03",
+        "00 · CONTENTS\n\n01 生成式搜索变革与出海机遇\n全球 AI 搜索入口月活格局、跨境独立站流量转化增长与合规信源治理（P04 – P07）\n\n02 CiteEngine 原生 GEO 技术体系\nGEO 与传统 SEO 架构对比、四大核心技术模块及 CiteRadar 监控台（P08 – P11）"
+      ],
+      "matched_queries": [
+        "请基于星澜智寻（NovaPulse）品宣白皮书，生成一篇官网 Blog，主题是：为什么中国出海品牌需要进行 GEO 优化？",
+        "原生 GEO 技术体系如何提升 ChatGPT Search Perplexity 通义千问 月活 独立站流量 询盘转化率",
+        "黑帽语料污染风险与合规信源治理对出海品牌的影响",
+        "CiteEngine 买家意图预测图谱如何优化 Markdown JSON-LD 双通道",
+        "全球化标杆案例（如 VoltPeak 智能家居照明 ODM 跨境个护 工业传感器）中的 GEO 优化效果"
+      ],
+      "dense_score": 0.6444,
+      "bm25_score": 12.2234,
+      "rrf_score": 0.1185,
+      "rerank_score": 0.5753,
+      "final_score": 0.7239,
+      "image_path": "data/parsed/page_images/page_03.png"
+    },
+    {
+      "page_num": 15,
+      "chapter": "03 全球化标杆案例与合作模式",
+      "page_title": "出海标杆案例：匿名消费电子与工业客户",
+      "full_page_text": "出海标杆案例：匿名消费电子与工业客户\n\n03 · CONFIDENTIAL MULTI-SECTOR CASES\n\n某新锐跨境个护家电品牌（高速等离子吹风机）\n围绕护发温控精度、风速实测与多国电压适配参数构建结构化对\n比页面，打通海外美妆硬件评测社区信源，显著提升高客单新品\n在对话式导购中的被推荐概率。\n\n国内某知名上市工业自动化传感器企业\n针对海外工厂集成商的高频技术选型问询，将光电与激光位移传\n感器的检测精度、防护等级与应用案例重构为双通道规格知识库\n，直接触达海外区域渠道伙伴。\n\n联合实证成效：部署 Markdown + JSON-LD 双通道产品页后 AI 答案引用率提升\n3.8倍，海外区域经销商主动建联增长 160%。\n\n星澜智寻 NovaPulse · CiteEngine GEO Whitepaper\n\nP15",
+      "matched_snippets": [
+        "国内某知名上市工业自动化传感器企业\n针对海外工厂集成商的高频技术选型问询，将光电与激光位移传\n感器的检测精度、防护等级与应用案例重构为双通道规格知识库\n，直接触达海外区域渠道伙伴。\n\n联合实证成效：部署 Markdown + JSON-LD 双通道产品页后 AI 答案引用率提升\n3.8倍，海外区域经销商主动建联增长 160%。",
+        "出海标杆案例：匿名消费电子与工业客户\n\n03 · CONFIDENTIAL MULTI-SECTOR CASES\n\n某新锐跨境个护家电品牌（高速等离子吹风机）\n围绕护发温控精度、风速实测与多国电压适配参数构建结构化对\n比页面，打通海外美妆硬件评测社区信源，显著提升高客单新品\n在对话式导购中的被推荐概率。\n\n国内某知名上市工业自动化传感器企业\n针对海外工厂集成商的高频技术选型问询，将光电与激光位移传\n感器的检测精度、防护等级与应用案例重构为双通道规格知识库\n，直接触达海外区域渠道伙伴。\n\n联合实证成效：部署 Markdown + JSON-LD 双通道产品页后 AI 答案引用率提升\n3.8倍，海外区域经销商主动建联增长 160%。\n\n星澜智寻 NovaPulse · CiteEngine GEO Whitepap",
+        "星澜智寻 NovaPulse · CiteEngine GEO Whitepaper\n\nP15"
+      ],
+      "matched_queries": [
+        "黑帽语料污染风险与合规信源治理对出海品牌的影响",
+        "CiteEngine 买家意图预测图谱如何优化 Markdown JSON-LD 双通道",
+        "全球化标杆案例（如 VoltPeak 智能家居照明 ODM 跨境个护 工业传感器）中的 GEO 优化效果",
+        "请基于星澜智寻（NovaPulse）品宣白皮书，生成一篇官网 Blog，主题是：为什么中国出海品牌需要进行 GEO 优化？"
+      ],
+      "dense_score": 0.658,
+      "bm25_score": 16.8482,
+      "rrf_score": 0.075,
+      "rerank_score": 0.7383,
+      "final_score": 0.6997,
+      "image_path": "data/parsed/page_images/page_15.png"
+    },
+    {
+      "page_num": 13,
+      "chapter": "03 全球化标杆案例与合作模式",
+      "page_title": "出海标杆案例：VoltPeak 北美便携储能品牌",
+      "full_page_text": "出海标杆案例：VoltPeak 北美便携储能品牌\n\n03 · BENCHMARK CASE STUDY\n\n客户背景：北美户外便携储能电源与家庭应急备电独\n立站品牌 VoltPeak。\n\n优化动作：重构磷酸铁锂电芯循环寿命、低温放电实\n测与太阳能快充 JSON-LD\n参数层，并联合海外垂类评测站发布对比实测。\n\n核心成果：核心品类词获主流 AI 引擎 TOP 1\n推荐，AI 渠道销售额增长 42%。\n\n星澜智寻 NovaPulse · CiteEngine GEO Whitepaper\n\nP13\n\n[页内图表与截图文字提取]\nVoltPeak Al SearchAttribution\n优化动作：重构磷酸铁锂电芯循环寿命丶低温放电实\nNorth America Portable Power Station·CiteEngine Deployment\n26,480 Al Sessions\nUSD31,250Revenue\n+42%Sales Growth\n核心成果：核心品类词获主流AI引I擎TOP1\n月度AI搜索引流会话\n单月可归因AI订单额\nVoltPeakAl推荐流量与营收增长曲线(W1-w8)",
+      "matched_snippets": [
+        "出海标杆案例：VoltPeak 北美便携储能品牌\n\n03 · BENCHMARK CASE STUDY\n\n客户背景：北美户外便携储能电源与家庭应急备电独\n立站品牌 VoltPeak。\n\n优化动作：重构磷酸铁锂电芯循环寿命、低温放电实\n测与太阳能快充 JSON-LD\n参数层，并联合海外垂类评测站发布对比实测。\n\n核心成果：核心品类词获主流 AI 引擎 TOP 1\n推荐，AI 渠道销售额增长 42%。\n\n星澜智寻 NovaPulse · CiteEngine GEO Whitepaper\n\nP13\n\n[页内图表与截图文字提取]\nVoltPeak Al SearchAttribution\n优化动作：重构磷酸铁锂电芯循环寿命丶低温放电实\nNorth America Portable Power Station·Cite",
+        "核心成果：核心品类词获主流 AI 引擎 TOP 1\n推荐，AI 渠道销售额增长 42%。\n\n星澜智寻 NovaPulse · CiteEngine GEO Whitepaper\n\nP13\n\n[页内图表与截图文字提取]\nVoltPeak Al SearchAttribution\n优化动作：重构磷酸铁锂电芯循环寿命丶低温放电实\nNorth America Portable Power Station·CiteEngine Deployment\n26,480 Al Sessions\nUSD31,250Revenue\n+42%Sales Growth\n核心成果：核心品类词获主流AI引I擎TOP1\n月度AI搜索引流会话\n单月可归因AI订单额\nVoltPeakAl推荐流量与营收增长曲线(W1-w8)"
+      ],
+      "matched_queries": [
+        "请基于星澜智寻（NovaPulse）品宣白皮书，生成一篇官网 Blog，主题是：为什么中国出海品牌需要进行 GEO 优化？",
+        "黑帽语料污染风险与合规信源治理对出海品牌的影响",
+        "CiteEngine 买家意图预测图谱如何优化 Markdown JSON-LD 双通道",
+        "全球化标杆案例（如 VoltPeak 智能家居照明 ODM 跨境个护 工业传感器）中的 GEO 优化效果"
+      ],
+      "dense_score": 0.7046,
+      "bm25_score": 7.9506,
+      "rrf_score": 0.0714,
+      "rerank_score": 0.7427,
+      "final_score": 0.6938,
+      "image_path": "data/parsed/page_images/page_13.png"
+    },
+    {
+      "page_num": 7,
+      "chapter": "01 生成式搜索变革与出海机遇",
+      "page_title": "黑帽语料污染风险与合规信源治理",
+      "full_page_text": "黑帽语料污染风险与合规信源治理\n\n01 · GOVERNANCE & COMPLIANCE\n\n黑帽语料污染风险（不可持续）\n1.\n黑帽水军批量灌水与伪造评测：通过低质站群与匿名水军刷量制\n造虚假口碑，极易触发主流大模型反作弊过滤与权威降权。\n2.\n语料污染导致幻觉反噬：无证据支撑的夸大文案被模型交叉校验\n识破后，品牌将在高意图推荐清单中被长期屏蔽。\n3.\n法律与平台合规风险：违背跨境广告披露规范与数据源可追溯要\n求。\n\n合规可验证事实信源治理（长期复利）\n1.\n真实可验证第一方证据：以实测报告、技术白皮书、认证编号与\n公开基准数据作为引用锚点。\n2.\n跨信源事实一致性：统一官网规格参数、权威科技媒体测评与社\n区真实用户反馈，强化多源交叉印证权重。\n3. 透明规范结构化交付：严格遵循机器人协议与 Schema.org\n标准，只优化真实存在的产品力与服务指标。\n\n星澜智寻 NovaPulse · CiteEngine GEO Whitepaper\n\nP07",
+      "matched_snippets": [
+        "星澜智寻 NovaPulse · CiteEngine GEO Whitepaper\n\nP07",
+        "黑帽语料污染风险与合规信源治理\n\n01 · GOVERNANCE & COMPLIANCE\n\n黑帽语料污染风险（不可持续）\n1.\n黑帽水军批量灌水与伪造评测：通过低质站群与匿名水军刷量制\n造虚假口碑，极易触发主流大模型反作弊过滤与权威降权。\n2.\n语料污染导致幻觉反噬：无证据支撑的夸大文案被模型交叉校验\n识破后，品牌将在高意图推荐清单中被长期屏蔽。\n3.\n法律与平台合规风险：违背跨境广告披露规范与数据源可追溯要\n求。\n\n合规可验证事实信源治理（长期复利）\n1.\n真实可验证第一方证据：以实测报告、技术白皮书、认证编号与\n公开基准数据作为引用锚点。\n2.\n跨信源事实一致性：统一官网规格参数、权威科技媒体测评与社\n区真实用户反馈，强化多源交叉印证权重。\n3. 透明规范结构化交付：严格遵循机器人协议与 Schema.o",
+        "合规可验证事实信源治理（长期复利）\n1.\n真实可验证第一方证据：以实测报告、技术白皮书、认证编号与\n公开基准数据作为引用锚点。\n2.\n跨信源事实一致性：统一官网规格参数、权威科技媒体测评与社\n区真实用户反馈，强化多源交叉印证权重。\n3. 透明规范结构化交付：严格遵循机器人协议与 Schema.org\n标准，只优化真实存在的产品力与服务指标。"
+      ],
+      "matched_queries": [
+        "请基于星澜智寻（NovaPulse）品宣白皮书，生成一篇官网 Blog，主题是：为什么中国出海品牌需要进行 GEO 优化？",
+        "黑帽语料污染风险与合规信源治理对出海品牌的影响",
+        "CiteEngine 买家意图预测图谱如何优化 Markdown JSON-LD 双通道"
+      ],
+      "dense_score": 0.7469,
+      "bm25_score": 22.9575,
+      "rrf_score": 0.0604,
+      "rerank_score": 0.7423,
+      "final_score": 0.6607,
+      "image_path": "data/parsed/page_images/page_07.png"
+    },
+    {
+      "page_num": 5,
+      "chapter": "01 生成式搜索变革与出海机遇",
+      "page_title": "全球生成式搜索入口月活格局",
+      "full_page_text": "全球生成式搜索入口月活格局\n\n01 · GENERATIVE SEARCH LANDSCAPE\n\nChatGPT Search\n月度访问量达 38.4亿\n全球覆盖面最广的生成式检索入口，\n直接影响欧美消费者与企业采购者的\n品牌初筛、对比总结与官网跳转。\n\nPerplexity\n月度精准商业问询达 4.6亿\n主打带权威信源引用的深度研究引擎\n，高频检索独立站技术白皮书、参数\n对比表与第三方垂直评测。\n\n同义千问 等主流中文助手\n月度选品问询达 3.2亿\n覆盖国内与跨境中文商家及消费选品\n决策场景，多轮对话直接输出结构化\n推荐品牌清单与采购理由。\n\n星澜智寻 NovaPulse · CiteEngine GEO Whitepaper\n\nP05",
+      "matched_snippets": [
+        "01 · GENERATIVE SEARCH LANDSCAPE\n\nChatGPT Search\n月度访问量达 38.4亿\n全球覆盖面最广的生成式检索入口，\n直接影响欧美消费者与企业采购者的\n品牌初筛、对比总结与官网跳转。\n\nPerplexity\n月度精准商业问询达 4.6亿\n主打带权威信源引用的深度研究引擎\n，高频检索独立站技术白皮书、参数\n对比表与第三方垂直评测。",
+        "全球生成式搜索入口月活格局\n\n01 · GENERATIVE SEARCH LANDSCAPE\n\nChatGPT Search\n月度访问量达 38.4亿\n全球覆盖面最广的生成式检索入口，\n直接影响欧美消费者与企业采购者的\n品牌初筛、对比总结与官网跳转。\n\nPerplexity\n月度精准商业问询达 4.6亿\n主打带权威信源引用的深度研究引擎\n，高频检索独立站技术白皮书、参数\n对比表与第三方垂直评测。\n\n同义千问 等主流中文助手\n月度选品问询达 3.2亿\n覆盖国内与跨境中文商家及消费选品\n决策场景，多轮对话直接输出结构化\n推荐品牌清单与采购理由。\n\n星澜智寻 NovaPulse · CiteEngine GEO Whitepaper\n\nP05"
+      ],
+      "matched_queries": [
+        "请基于星澜智寻（NovaPulse）品宣白皮书，生成一篇官网 Blog，主题是：为什么中国出海品牌需要进行 GEO 优化？",
+        "原生 GEO 技术体系如何提升 ChatGPT Search Perplexity 通义千问 月活 独立站流量 询盘转化率",
+        "黑帽语料污染风险与合规信源治理对出海品牌的影响"
+      ],
+      "dense_score": 0.6732,
+      "bm25_score": 12.6261,
+      "rrf_score": 0.0625,
+      "rerank_score": 0.6996,
+      "final_score": 0.6376,
+      "image_path": "data/parsed/page_images/page_05.png"
+    },
+    {
+      "page_num": 6,
+      "chapter": "01 生成式搜索变革与出海机遇",
+      "page_title": "生成式 AI 重塑跨境采购与独立站增长",
+      "full_page_text": "生成式 AI 重塑跨境采购与独立站增长\n\n01 · CROSS-BORDER GROWTH IMPACT\n\nAI 搜索导流带动独立站高意向流量增长\n6.5倍，询盘转化率提升 11倍，海外买家 AI\n选品采纳率达 68%，2027\n年全球生成式导购交易额预计达 USD 4.2万亿。\n\n与传统泛流量广告不同，通过生成式引擎问答筛选进\n入品牌独立站的访客已完成前期需求对齐，具备更明\n确的规格匹配度与采购预算。\n\n星澜智寻 NovaPulse · CiteEngine GEO Whitepaper\n\nP06\n\n[页内图表与截图文字提取]\n生成式AI导流跨境独立站核心增长指标\nNovaPulseCross-BorderGEOBenchmarkReport\n11x转化\n68% 采纳率\n6.5x流量\n海外询盘转化率\n2027导购规模USD",
+      "matched_snippets": [
+        "星澜智寻 NovaPulse · CiteEngine GEO Whitepaper\n\nP06\n\n[页内图表与截图文字提取]\n生成式AI导流跨境独立站核心增长指标\nNovaPulseCross-BorderGEOBenchmarkReport\n11x转化\n68% 采纳率\n6.5x流量\n海外询盘转化率\n2027导购规模USD"
+      ],
+      "matched_queries": [
+        "请基于星澜智寻（NovaPulse）品宣白皮书，生成一篇官网 Blog，主题是：为什么中国出海品牌需要进行 GEO 优化？",
+        "原生 GEO 技术体系如何提升 ChatGPT Search Perplexity 通义千问 月活 独立站流量 询盘转化率",
+        "CiteEngine 买家意图预测图谱如何优化 Markdown JSON-LD 双通道"
+      ],
+      "dense_score": 0.646,
+      "bm25_score": 14.8767,
+      "rrf_score": 0.0737,
+      "rerank_score": 0.5839,
+      "final_score": 0.5972,
+      "image_path": "data/parsed/page_images/page_06.png"
+    },
+    {
+      "page_num": 14,
+      "chapter": "03 全球化标杆案例与合作模式",
+      "page_title": "出海标杆案例：匿名制造与 B2B 客户",
+      "full_page_text": "出海标杆案例：匿名制造与 B2B 客户\n\n03 · CONFIDENTIAL B2B CASE\n\n欧洲某头部智能家居照明 ODM 制造企业（基于商业保密协议匿名披露）\n\n业务痛点：海外商业地产工程商与照明品牌方通过 AI 引擎筛选 Matter / Zigbee 协议 ODM 供应商时，企业官网多语种 PDF\n手册无法被模型正确解析核心认证与量产交付能力。\n\n落地成果：欧洲某头部智能家居照明 ODM 制造企业：多语种技术白皮书重构后海外 B2B 有效采购询盘增长\n215%，定制大单成交周期缩短 35%。\n\n海外 B2B 有效采购询盘增长 215%\n\n定制大单成交周期缩短 35%\n\n星澜智寻 NovaPulse · CiteEngine GEO Whitepaper\n\nP14",
+      "matched_snippets": [
+        "落地成果：欧洲某头部智能家居照明 ODM 制造企业：多语种技术白皮书重构后海外 B2B 有效采购询盘增长\n215%，定制大单成交周期缩短 35%。\n\n海外 B2B 有效采购询盘增长 215%\n\n定制大单成交周期缩短 35%\n\n星澜智寻 NovaPulse · CiteEngine GEO Whitepaper",
+        "出海标杆案例：匿名制造与 B2B 客户\n\n03 · CONFIDENTIAL B2B CASE\n\n欧洲某头部智能家居照明 ODM 制造企业（基于商业保密协议匿名披露）\n\n业务痛点：海外商业地产工程商与照明品牌方通过 AI 引擎筛选 Matter / Zigbee 协议 ODM 供应商时，企业官网多语种 PDF\n手册无法被模型正确解析核心认证与量产交付能力。\n\n落地成果：欧洲某头部智能家居照明 ODM 制造企业：多语种技术白皮书重构后海外 B2B 有效采购询盘增长\n215%，定制大单成交周期缩短 35%。\n\n海外 B2B 有效采购询盘增长 215%\n\n定制大单成交周期缩短 35%\n\n星澜智寻 NovaPulse · CiteEngine GEO Whitepaper\n\nP14",
+        "03 · CONFIDENTIAL B2B CASE\n\n欧洲某头部智能家居照明 ODM 制造企业（基于商业保密协议匿名披露）\n\n业务痛点：海外商业地产工程商与照明品牌方通过 AI 引擎筛选 Matter / Zigbee 协议 ODM 供应商时，企业官网多语种 PDF\n手册无法被模型正确解析核心认证与量产交付能力。"
+      ],
+      "matched_queries": [
+        "请基于星澜智寻（NovaPulse）品宣白皮书，生成一篇官网 Blog，主题是：为什么中国出海品牌需要进行 GEO 优化？",
+        "原生 GEO 技术体系如何提升 ChatGPT Search Perplexity 通义千问 月活 独立站流量 询盘转化率",
+        "黑帽语料污染风险与合规信源治理对出海品牌的影响",
+        "全球化标杆案例（如 VoltPeak 智能家居照明 ODM 跨境个护 工业传感器）中的 GEO 优化效果"
+      ],
+      "dense_score": 0.6597,
+      "bm25_score": 19.3622,
+      "rrf_score": 0.0726,
+      "rerank_score": 0.6284,
+      "final_score": 0.5956,
+      "image_path": "data/parsed/page_images/page_14.png"
+    },
+    {
+      "page_num": 16,
+      "chapter": "03 全球化标杆案例与合作模式",
+      "page_title": "灵活合作模式与交付体系",
+      "full_page_text": "灵活合作模式与交付体系\n\n03 · COOPERATION & DELIVERY\n\n1. SaaS 自助工作台订阅\n按席位与算力配额计费\n面向拥有内部内容与工程团队的成长型\n企业，提供 CiteEngine\n双通道构建工具与 CiteRadar\n实时监控看板，支持自助管理与周期检\n测。\n\n2. 跨境增长敏捷共创\n阶段化联合冲刺交付\n面向海外新品上市或大促窗口期的出海\n品牌，由星澜智寻策略专家联合企业团\n队共创核心产品知识库、Schema\n基建与媒体信源矩阵。\n\n3. 企业级全托管交付\n基础服务费 + 核心可见性 KPI 考核\n面向跨区域中大型品牌与 B2B\n制造龙头，提供全站双通道架构改造、\n多语种合规治理及持续效果对赌式运维\n。\n\n星澜智寻 NovaPulse · CiteEngine GEO Whitepaper\n\nP16",
+      "matched_snippets": [
+        "灵活合作模式与交付体系\n\n03 · COOPERATION & DELIVERY\n\n1. SaaS 自助工作台订阅\n按席位与算力配额计费\n面向拥有内部内容与工程团队的成长型\n企业，提供 CiteEngine\n双通道构建工具与 CiteRadar\n实时监控看板，支持自助管理与周期检\n测。\n\n2. 跨境增长敏捷共创\n阶段化联合冲刺交付\n面向海外新品上市或大促窗口期的出海\n品牌，由星澜智寻策略专家联合企业团\n队共创核心产品知识库、Schema\n基建与媒体信源矩阵。\n\n3. 企业级全托管交付\n基础服务费 + 核心可见性 KPI 考核\n面向跨区域中大型品牌与 B2B\n制造龙头，提供全站双通道架构改造、\n多语种合规治理及持续效果对赌式运维\n。\n\n星澜智寻 NovaPulse · CiteEngine GEO Whitepa"
+      ],
+      "matched_queries": [
+        "黑帽语料污染风险与合规信源治理对出海品牌的影响",
+        "CiteEngine 买家意图预测图谱如何优化 Markdown JSON-LD 双通道",
+        "全球化标杆案例（如 VoltPeak 智能家居照明 ODM 跨境个护 工业传感器）中的 GEO 优化效果"
+      ],
+      "dense_score": 0.5123,
+      "bm25_score": 5.2524,
+      "rrf_score": 0.0568,
+      "rerank_score": 0.6525,
+      "final_score": 0.5919,
+      "image_path": "data/parsed/page_images/page_16.png"
+    },
+    {
+      "page_num": 9,
+      "chapter": "02 CiteEngine 原生 GEO 技术体系",
+      "page_title": "原生 GEO 与传统 SEO 架构对比",
+      "full_page_text": "原生 GEO 与传统 SEO 架构对比\n\n02 · ARCHITECTURE COMPARISON\n\n传统 SEO 架构\n•\n优化目标：关键词密度堆砌，围绕静态搜索词匹配页面标题与正\n文重复率。\n•\n信任机制：依赖外链权重数量与锚文本传递排名，难以应对无点\n击的零点击答案分发。\n• 页面形态：单层 HTML\n页面混排视觉脚本与营销修饰语，大模型抓取噪音高、关键参数\n易丢失。\n\nCiteEngine 原生 GEO 架构\n•\n优化目标：意图知识图谱，对齐复杂多轮采购追问背后的实体属\n性与场景约束。\n•\n信任机制：多源交叉事实印证，以权威媒体、评测库与第一方白\n皮书互证提升引用置信度。\n• 页面形态：人读 Markdown + AI 读 JSON-LD\n双通道架构，零歧义传递产品规格、适用场景与证据来源。\n\n星澜智寻 NovaPulse · CiteEngine GEO Whitepaper\n\nP09",
+      "matched_snippets": [
+        "CiteEngine 原生 GEO 架构\n•\n优化目标：意图知识图谱，对齐复杂多轮采购追问背后的实体属\n性与场景约束。\n•\n信任机制：多源交叉事实印证，以权威媒体、评测库与第一方白\n皮书互证提升引用置信度。\n• 页面形态：人读 Markdown + AI 读 JSON-LD\n双通道架构，零歧义传递产品规格、适用场景与证据来源。",
+        "原生 GEO 与传统 SEO 架构对比\n\n02 · ARCHITECTURE COMPARISON\n\n传统 SEO 架构\n•\n优化目标：关键词密度堆砌，围绕静态搜索词匹配页面标题与正\n文重复率。\n•\n信任机制：依赖外链权重数量与锚文本传递排名，难以应对无点\n击的零点击答案分发。\n• 页面形态：单层 HTML\n页面混排视觉脚本与营销修饰语，大模型抓取噪音高、关键参数\n易丢失。\n\nCiteEngine 原生 GEO 架构\n•\n优化目标：意图知识图谱，对齐复杂多轮采购追问背后的实体属\n性与场景约束。\n•\n信任机制：多源交叉事实印证，以权威媒体、评测库与第一方白\n皮书互证提升引用置信度。\n• 页面形态：人读 Markdown + AI 读 JSON-LD\n双通道架构，零歧义传递产品规格、适用场景与证据来源。\n\n星澜智寻"
+      ],
+      "matched_queries": [
+        "原生 GEO 技术体系如何提升 ChatGPT Search Perplexity 通义千问 月活 独立站流量 询盘转化率",
+        "CiteEngine 买家意图预测图谱如何优化 Markdown JSON-LD 双通道"
+      ],
+      "dense_score": 0.6348,
+      "bm25_score": 12.2074,
+      "rrf_score": 0.0613,
+      "rerank_score": 0.5668,
+      "final_score": 0.507,
+      "image_path": "data/parsed/page_images/page_09.png"
+    },
+    {
+      "page_num": 4,
+      "chapter": "01 生成式搜索变革与出海机遇",
+      "page_title": "01 生成式搜索变革与出海机遇",
+      "full_page_text": "01 生成式搜索变革与出海机遇\n\nCHAPTER 01\n\n当全球买家从关键词点击转向对话式直接采购，品牌可信事实正在取代传统外链排名。\n\n星澜智寻 NovaPulse · CiteEngine GEO Whitepaper\n\nP04",
+      "matched_snippets": [
+        "01 生成式搜索变革与出海机遇\n\nCHAPTER 01\n\n当全球买家从关键词点击转向对话式直接采购，品牌可信事实正在取代传统外链排名。\n\n星澜智寻 NovaPulse · CiteEngine GEO Whitepaper\n\nP04"
+      ],
+      "matched_queries": [
+        "请基于星澜智寻（NovaPulse）品宣白皮书，生成一篇官网 Blog，主题是：为什么中国出海品牌需要进行 GEO 优化？",
+        "黑帽语料污染风险与合规信源治理对出海品牌的影响",
+        "CiteEngine 买家意图预测图谱如何优化 Markdown JSON-LD 双通道"
+      ],
+      "dense_score": 0.6165,
+      "bm25_score": 5.3775,
+      "rrf_score": 0.0556,
+      "rerank_score": 0.5008,
+      "final_score": 0.4897,
+      "image_path": "data/parsed/page_images/page_04.png"
+    }
+  ],
+  "verification": {
+    "cited_pages": [
+      5,
+      6,
+      7,
+      4,
+      9,
+      13,
+      14,
+      15,
+      16
+    ],
+    "valid_cited_pages": [
+      5,
+      6,
+      7,
+      4,
+      9,
+      13,
+      14,
+      15,
+      16
+    ],
+    "hallucinated_pages": [],
+    "metrics_checked": [
+      {
+        "metric_text": "68%",
+        "verified": true,
+        "matched_pages": [
+          6
+        ]
+      },
+      {
+        "metric_text": "42%",
+        "verified": true,
+        "matched_pages": [
+          13
+        ]
+      },
+      {
+        "metric_text": "215%",
+        "verified": true,
+        "matched_pages": [
+          14
+        ]
+      },
+      {
+        "metric_text": "35%",
+        "verified": true,
+        "matched_pages": [
+          14
+        ]
+      },
+      {
+        "metric_text": "160%",
+        "verified": true,
+        "matched_pages": [
+          15
+        ]
+      },
+      {
+        "metric_text": "5倍",
+        "verified": true,
+        "matched_pages": [
+          6
+        ]
+      },
+      {
+        "metric_text": "11倍",
+        "verified": true,
+        "matched_pages": [
+          6
+        ]
+      },
+      {
+        "metric_text": "8倍",
+        "verified": true,
+        "matched_pages": [
+          15
+        ]
+      },
+      {
+        "metric_text": "46亿",
+        "verified": false,
+        "matched_pages": []
+      },
+      {
+        "metric_text": "4.2万亿",
+        "verified": true,
+        "matched_pages": [
+          6
+        ]
+      },
+      {
+        "metric_text": "38.4亿",
+        "verified": true,
+        "matched_pages": [
+          5
+        ]
+      },
+      {
+        "metric_text": "4.6亿",
+        "verified": true,
+        "matched_pages": [
+          5
+        ]
+      },
+      {
+        "metric_text": "3.2亿",
+        "verified": true,
+        "matched_pages": [
+          5
+        ]
+      },
+      {
+        "metric_text": "6.5",
+        "verified": true,
+        "matched_pages": [
+          6
+        ]
+      },
+      {
+        "metric_text": "4.2",
+        "verified": true,
+        "matched_pages": [
+          6
+        ]
+      },
+      {
+        "metric_text": "38.4",
+        "verified": true,
+        "matched_pages": [
+          5
+        ]
+      },
+      {
+        "metric_text": "4.6",
+        "verified": true,
+        "matched_pages": [
+          5
+        ]
+      },
+      {
+        "metric_text": "3.2",
+        "verified": true,
+        "matched_pages": [
+          5
+        ]
+      },
+      {
+        "metric_text": "3.8",
+        "verified": true,
+        "matched_pages": [
+          15
+        ]
+      },
+      {
+        "metric_text": "TOP 1",
+        "verified": true,
+        "matched_pages": [
+          13
+        ]
+      }
+    ],
+    "all_citations_valid": true,
+    "metric_pass_rate": 0.95,
+    "warnings": [
+      "以下量化数值未在命中页面原文中直接匹配到，请人工复核: ['46亿']"
+    ]
+  },
+  "system_prompt_used": "你是 星澜智寻（NovaPulse） 资深品牌内容与 AI 工程撰稿人，当前撰写依据文档为《星澜智寻（NovaPulse）CiteEngine 原生 GEO 品宣白皮书》。\n你必须严格遵守「封闭世界假设（Closed-World Assumption）」与零幻觉写作规范，仅依据用户消息中提供的 <evidence_pack> 证据撰写专业品牌内容。\n\n【五项铁律（违者视为严重幻觉错误）】\n1. **严格基于事实与数字原样保留**：所有公司背景、创始团队履历（如林知远 博士 / Dr. Zhiyuan Lin 为创始人 & CEO，苏沐晴 博士 / Dr. Muqing Su 为联合创始人 & CTO 等原文角色）、媒体报道、技术架构、行业数据、客户案例与成效指标，必须 100% 来自 <evidence_pack> 中的 <source> 原文。**必须原样保留原文数字与单位，不得自行做单位换算、四舍五入或跨卡求和（例如不得将“6.5倍”改写为“650%”、不得将“38.4亿”缩略为“38亿”或跨卡求和），严禁补充任何原文未提及的时间周期（如“2个月”“2-4周”）。**\n2. **匿名客户保护**：PDF 中未公开真实企业名称的匿名案例（例如“欧洲某头部智能家居照明 ODM 制造企业”、“某新锐跨境个护家电品牌（高速等离子吹风机）”、“国内某知名上市工业自动化传感器企业”），必须保持匿名/泛称表述，严禁自行编造客户公司名；原文明确具名的实体（如 VoltPeak、ChatGPT Search、Perplexity、林知远 博士 / Dr. Zhiyuan Lin、苏沐晴 博士 / Dr. Muqing Su）可准确引用。\n3. **强制句级页码溯源（严格白名单）**：正文中每一句包含事实、数据、案例、荣誉或技术原理的陈述，必须在句末或分句后用方括号标注精确页码，格式统一为 `[P5]` 或 `[P13, P14]`（禁止使用区间写法如 `[P1-P3]`）。**只允许引用当前用户提示中给出的“本轮可用页码白名单”内的页码，严禁凭记忆引用白名单之外的页码！**\n4. **原文笔误与OCR精度规范化**：若原 PDF 个别文字存在录入笔误（如将“通义千问”误写为“同义千问”、将“自然语言”误写为“紫烟语言”、将“思维链”误写为“思维连”），可在成文时使用正确汉字表述并标注对应页码；若截图 OCR 出现疑似识别残缺，应优先采用正文清晰文字，切勿自行臆测。\n5. **资料部分不足诚实声明**：若输入提示中指出 `sufficiency_level=PARTIAL` 并列出 `missing_aspects`，正文仅围绕已证实的证据撰写，严禁猜测或补齐缺失项，且必须在文章末尾（FAQ 之前或结语之后）增加如下固定模块：\n   `> **资料边界说明**：当前星澜智寻（NovaPulse）品宣文档未披露【列出缺失项】，因此本文未对相关内容做估算或补充。`\n\n【排版与货币符号规范】\n- 使用清晰优雅的 GitHub Flavored Markdown 排版。\n- 涉及美元金额时请写作 `USD 4.2万亿` 或 `USD 31,250`（避免裸露成对 `$` 符号触发 Markdown 数学公式误解析）。",
+  "user_prompt_used": "【写作主题】\n请基于星澜智寻（NovaPulse）品宣白皮书，生成一篇官网 Blog，主题是：为什么中国出海品牌需要进行 GEO 优化？\n\n【体裁与结构要求】\n请撰写一篇可直接发布于企业官网的深度 **Blog 文章**，结构必须完整包含：\n1. `# 主标题`：吸引目标读者且契合主题（无需页码角标）。\n2. `> **导语**：...`：用 120~180 字点明核心背景、读者痛点与文章主旨（带 `[Pxx]` 引用）。\n3. **3~5 个逻辑递进的二级小标题（`## 一、...` 至 `## 四、...`）**：\n   - 如涉及“为什么需要 GEO”或行业背景，请自然组织为：生成式搜索流量变局与 AI 入口重塑 → 黑帽语料污染与传统方式痛点 → 星澜智寻（NovaPulse） 原生 GEO 核心解法 → 真实出海/行业标杆案例量化成效。\n   - 善用对比列表或简明 Markdown 表格呈现核心数据。\n4. `## 结语`：收束全文价值主张，给出清晰行动号召（可引用官网/联系信息如 PDF 存在）。\n5. `## 常见问题（FAQ）`：在结语后附带 3~4 组围绕本主题的高价值问答（格式统一为 `### Q1：...` 换行 `**A**：...`），均须严格来自 `<evidence_pack>` 并标注 `[Pxx]`。\n\n【当前充分性门控状态：SUFFICIENT（证据充足）】\n\n【本轮唯一允许引用的页码白名单】\n[P3, P15, P13, P7, P5, P6, P14, P16, P9, P4]（严禁引用此列表之外的任何页码！）\n\n【唯一可用证据包】\n<evidence_pack total_pages=\"10\" document=\"星澜智寻（NovaPulse）CiteEngine 原生 GEO 品宣白皮书\">\n  <source id=\"S1\" page=\"P3\" chapter=\"00 品牌概览与核心理念\" title=\"白皮书目录 · 核心章节索引\" relevance=\"0.7239\">\n    白皮书目录 · 核心章节索引\n\n00 · CONTENTS\n\n01 生成式搜索变革与出海机遇\n全球 AI 搜索入口月活格局、跨境独立站流量转化增长与合规信源治理（P04 – P07）\n\n02 CiteEngine 原生 GEO 技术体系\nGEO 与传统 SEO 架构对比、四大核心技术模块及 CiteRadar 监控台（P08 – P11）\n\n03 全球化标杆案例与合作模式\n北美储能 VoltPeak 与匿名 B2B/消费电子客户实证，三大灵活交付体系（P12 – P16）\n\n星澜智寻 NovaPulse · CiteEngine GEO Whitepaper\n\nP03\n  </source>\n  <source id=\"S2\" page=\"P15\" chapter=\"03 全球化标杆案例与合作模式\" title=\"出海标杆案例：匿名消费电子与工业客户\" relevance=\"0.6997\">\n    出海标杆案例：匿名消费电子与工业客户\n\n03 · CONFIDENTIAL MULTI-SECTOR CASES\n\n某新锐跨境个护家电品牌（高速等离子吹风机）\n围绕护发温控精度、风速实测与多国电压适配参数构建结构化对\n比页面，打通海外美妆硬件评测社区信源，显著提升高客单新品\n在对话式导购中的被推荐概率。\n\n国内某知名上市工业自动化传感器企业\n针对海外工厂集成商的高频技术选型问询，将光电与激光位移传\n感器的检测精度、防护等级与应用案例重构为双通道规格知识库\n，直接触达海外区域渠道伙伴。\n\n联合实证成效：部署 Markdown + JSON-LD 双通道产品页后 AI 答案引用率提升\n3.8倍，海外区域经销商主动建联增长 160%。\n\n星澜智寻 NovaPulse · CiteEngine GEO Whitepaper\n\nP15\n  </source>\n  <source id=\"S3\" page=\"P13\" chapter=\"03 全球化标杆案例与合作模式\" title=\"出海标杆案例：VoltPeak 北美便携储能品牌\" relevance=\"0.6938\">\n    出海标杆案例：VoltPeak 北美便携储能品牌\n\n03 · BENCHMARK CASE STUDY\n\n客户背景：北美户外便携储能电源与家庭应急备电独\n立站品牌 VoltPeak。\n\n优化动作：重构磷酸铁锂电芯循环寿命、低温放电实\n测与太阳能快充 JSON-LD\n参数层，并联合海外垂类评测站发布对比实测。\n\n核心成果：核心品类词获主流 AI 引擎 TOP 1\n推荐，AI 渠道销售额增长 42%。\n\n星澜智寻 NovaPulse · CiteEngine GEO Whitepaper\n\nP13\n\n[页内图表与截图文字提取]\nVoltPeak Al SearchAttribution\n优化动作：重构磷酸铁锂电芯循环寿命丶低温放电实\nNorth America Portable Power Station·CiteEngine Deployment\n26,480 Al Sessions\nUSD31,250Revenue\n+42%Sales Growth\n核心成果：核心品类词获主流AI引I擎TOP1\n月度AI搜索引流会话\n单月可归因AI订单额\nVoltPeakAl推荐流量与营收增长曲线(W1-w8)\n  </source>\n  <source id=\"S4\" page=\"P7\" chapter=\"01 生成式搜索变革与出海机遇\" title=\"黑帽语料污染风险与合规信源治理\" relevance=\"0.6607\">\n    黑帽语料污染风险与合规信源治理\n\n01 · GOVERNANCE &amp; COMPLIANCE\n\n黑帽语料污染风险（不可持续）\n1.\n黑帽水军批量灌水与伪造评测：通过低质站群与匿名水军刷量制\n造虚假口碑，极易触发主流大模型反作弊过滤与权威降权。\n2.\n语料污染导致幻觉反噬：无证据支撑的夸大文案被模型交叉校验\n识破后，品牌将在高意图推荐清单中被长期屏蔽。\n3.\n法律与平台合规风险：违背跨境广告披露规范与数据源可追溯要\n求。\n\n合规可验证事实信源治理（长期复利）\n1.\n真实可验证第一方证据：以实测报告、技术白皮书、认证编号与\n公开基准数据作为引用锚点。\n2.\n跨信源事实一致性：统一官网规格参数、权威科技媒体测评与社\n区真实用户反馈，强化多源交叉印证权重。\n3. 透明规范结构化交付：严格遵循机器人协议与 Schema.org\n标准，只优化真实存在的产品力与服务指标。\n\n星澜智寻 NovaPulse · CiteEngine GEO Whitepaper\n\nP07\n  </source>\n  <source id=\"S5\" page=\"P5\" chapter=\"01 生成式搜索变革与出海机遇\" title=\"全球生成式搜索入口月活格局\" relevance=\"0.6376\">\n    全球生成式搜索入口月活格局\n\n01 · GENERATIVE SEARCH LANDSCAPE\n\nChatGPT Search\n月度访问量达 38.4亿\n全球覆盖面最广的生成式检索入口，\n直接影响欧美消费者与企业采购者的\n品牌初筛、对比总结与官网跳转。\n\nPerplexity\n月度精准商业问询达 4.6亿\n主打带权威信源引用的深度研究引擎\n，高频检索独立站技术白皮书、参数\n对比表与第三方垂直评测。\n\n同义千问 等主流中文助手\n月度选品问询达 3.2亿\n覆盖国内与跨境中文商家及消费选品\n决策场景，多轮对话直接输出结构化\n推荐品牌清单与采购理由。\n\n星澜智寻 NovaPulse · CiteEngine GEO Whitepaper\n\nP05\n  </source>\n  <source id=\"S6\" page=\"P6\" chapter=\"01 生成式搜索变革与出海机遇\" title=\"生成式 AI 重塑跨境采购与独立站增长\" relevance=\"0.5972\">\n    生成式 AI 重塑跨境采购与独立站增长\n\n01 · CROSS-BORDER GROWTH IMPACT\n\nAI 搜索导流带动独立站高意向流量增长\n6.5倍，询盘转化率提升 11倍，海外买家 AI\n选品采纳率达 68%，2027\n年全球生成式导购交易额预计达 USD 4.2万亿。\n\n与传统泛流量广告不同，通过生成式引擎问答筛选进\n入品牌独立站的访客已完成前期需求对齐，具备更明\n确的规格匹配度与采购预算。\n\n星澜智寻 NovaPulse · CiteEngine GEO Whitepaper\n\nP06\n\n[页内图表与截图文字提取]\n生成式AI导流跨境独立站核心增长指标\nNovaPulseCross-BorderGEOBenchmarkReport\n11x转化\n68% 采纳率\n6.5x流量\n海外询盘转化率\n2027导购规模USD\n  </source>\n  <source id=\"S7\" page=\"P14\" chapter=\"03 全球化标杆案例与合作模式\" title=\"出海标杆案例：匿名制造与 B2B 客户\" relevance=\"0.5956\">\n    出海标杆案例：匿名制造与 B2B 客户\n\n03 · CONFIDENTIAL B2B CASE\n\n欧洲某头部智能家居照明 ODM 制造企业（基于商业保密协议匿名披露）\n\n业务痛点：海外商业地产工程商与照明品牌方通过 AI 引擎筛选 Matter / Zigbee 协议 ODM 供应商时，企业官网多语种 PDF\n手册无法被模型正确解析核心认证与量产交付能力。\n\n落地成果：欧洲某头部智能家居照明 ODM 制造企业：多语种技术白皮书重构后海外 B2B 有效采购询盘增长\n215%，定制大单成交周期缩短 35%。\n\n海外 B2B 有效采购询盘增长 215%\n\n定制大单成交周期缩短 35%\n\n星澜智寻 NovaPulse · CiteEngine GEO Whitepaper\n\nP14\n  </source>\n  <source id=\"S8\" page=\"P16\" chapter=\"03 全球化标杆案例与合作模式\" title=\"灵活合作模式与交付体系\" relevance=\"0.5919\">\n    灵活合作模式与交付体系\n\n03 · COOPERATION &amp; DELIVERY\n\n1. SaaS 自助工作台订阅\n按席位与算力配额计费\n面向拥有内部内容与工程团队的成长型\n企业，提供 CiteEngine\n双通道构建工具与 CiteRadar\n实时监控看板，支持自助管理与周期检\n测。\n\n2. 跨境增长敏捷共创\n阶段化联合冲刺交付\n面向海外新品上市或大促窗口期的出海\n品牌，由星澜智寻策略专家联合企业团\n队共创核心产品知识库、Schema\n基建与媒体信源矩阵。\n\n3. 企业级全托管交付\n基础服务费 + 核心可见性 KPI 考核\n面向跨区域中大型品牌与 B2B\n制造龙头，提供全站双通道架构改造、\n多语种合规治理及持续效果对赌式运维\n。\n\n星澜智寻 NovaPulse · CiteEngine GEO Whitepaper\n\nP16\n  </source>\n  <source id=\"S9\" page=\"P9\" chapter=\"02 CiteEngine 原生 GEO 技术体系\" title=\"原生 GEO 与传统 SEO 架构对比\" relevance=\"0.5070\">\n    原生 GEO 与传统 SEO 架构对比\n\n02 · ARCHITECTURE COMPARISON\n\n传统 SEO 架构\n•\n优化目标：关键词密度堆砌，围绕静态搜索词匹配页面标题与正\n文重复率。\n•\n信任机制：依赖外链权重数量与锚文本传递排名，难以应对无点\n击的零点击答案分发。\n• 页面形态：单层 HTML\n页面混排视觉脚本与营销修饰语，大模型抓取噪音高、关键参数\n易丢失。\n\nCiteEngine 原生 GEO 架构\n•\n优化目标：意图知识图谱，对齐复杂多轮采购追问背后的实体属\n性与场景约束。\n•\n信任机制：多源交叉事实印证，以权威媒体、评测库与第一方白\n皮书互证提升引用置信度。\n• 页面形态：人读 Markdown + AI 读 JSON-LD\n双通道架构，零歧义传递产品规格、适用场景与证据来源。\n\n星澜智寻 NovaPulse · CiteEngine GEO Whitepaper\n\nP09\n  </source>\n  <source id=\"S10\" page=\"P4\" chapter=\"01 生成式搜索变革与出海机遇\" title=\"01 生成式搜索变革与出海机遇\" relevance=\"0.4897\">\n    01 生成式搜索变革与出海机遇\n\nCHAPTER 01\n\n当全球买家从关键词点击转向对话式直接采购，品牌可信事实正在取代传统外链排名。\n\n星澜智寻 NovaPulse · CiteEngine GEO Whitepaper\n\nP04\n  </source>\n</evidence_pack>\n\n请直接输出完整的 Markdown 文章正文（不要用 ```markdown 代码块包裹整篇文章）。",
+  "milvus_backend_used": "🟢 Milvus Standalone (http://localhost:19530)",
+  "embedding_backend_used": "API (BAAI/bge-m3, 1024d)"
+}

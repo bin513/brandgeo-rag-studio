@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "星澜智寻（NovaPulse）CiteEngine 原生 GEO 产品与解决方案介绍",
+      "description": "星澜智寻（NovaPulse）致力于构建可验证、结构化、机器可读的第一方品牌事实底座，帮助全球化企业赢得生成式 AI 搜索时代的权威推荐与长期信任。 作为 CiteEngine 原生生成式引擎优化平台，其核心定位是让可信品牌事实成为生成式 AI 的首选引用源。",
+      "inLanguage": "zh-CN",
+      "author": {
+        "@type": "Organization",
+        "name": "星澜智寻（NovaPulse）",
+        "url": "https://novapulse.example.com",
+        "email": "hello@novapulse.example.com"
+      },
+      "articleSection": [
+        "一、什么是原生 GEO（对比传统 SEO）",
+        "二、核心技术体系与模块能力",
+        "三、全链路 AI 可见性监控与成效验证",
+        "四、交付体系与总结"
+      ],
+      "citation": [
+        "星澜智寻（NovaPulse）CiteEngine 原生 GEO 品宣白皮书 P2",
+        "星澜智寻（NovaPulse）CiteEngine 原生 GEO 品宣白皮书 P1",
+        "星澜智寻（NovaPulse）CiteEngine 原生 GEO 品宣白皮书 P9",
+        "星澜智寻（NovaPulse）CiteEngine 原生 GEO 品宣白皮书 P8",
+        "星澜智寻（NovaPulse）CiteEngine 原生 GEO 品宣白皮书 P10",
+        "星澜智寻（NovaPulse）CiteEngine 原生 GEO 品宣白皮书 P11",
+        "星澜智寻（NovaPulse）CiteEngine 原生 GEO 品宣白皮书 P6",
+        "星澜智寻（NovaPulse）CiteEngine 原生 GEO 品宣白皮书 P16"
+      ]
+    }
+  ]
+}

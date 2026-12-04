@@ -1,0 +1,29 @@
+name: brand-geo-rag
+
+services:
+  standalone:
+    container_name: brand-geo-milvus-standalone
+    image: milvusdb/milvus:v2.5.6
+    security_opt:
+      - seccomp:unconfined
+    environment:
+      ETCD_USE_EMBED: "true"
+      ETCD_DATA_DIR: /var/lib/milvus/etcd
+      ETCD_CONFIG_PATH: /milvus/configs/embedEtcd.yaml
+      COMMON_STORAGETYPE: local
+      DEPLOY_MODE: STANDALONE
+    volumes:
+      - ./volumes/milvus:/var/lib/milvus
+      - ./docker/embedEtcd.yaml:/milvus/configs/embedEtcd.yaml:ro
+      - ./docker/user.yaml:/milvus/configs/user.yaml:ro
+    ports:
+      - "19530:19530"
+      - "9091:9091"
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:9091/healthz"]
+      interval: 15s
+      start_period: 45s
+      timeout: 10s
+      retries: 5
+    command: ["milvus", "run", "standalone"]
+    restart: unless-stopped

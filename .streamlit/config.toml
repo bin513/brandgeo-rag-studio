@@ -1,0 +1,71 @@
+[server]
+enableStaticServing = true
+
+[theme]
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@600;700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+baseFontSize = 15
+headingFontSizes = ["28px", "21px", "17px", "15px", "14px", "12px"]
+headingFontWeights = [700, 600, 600, 600, 500, 500]
+metricValueFontSize = "1.75rem"
+metricValueFontWeight = 700
+baseRadius = "10px"
+buttonRadius = "8px"
+showSidebarBorder = true
+paddingTop = "1.4rem"
+paddingBottom = "2.5rem"
+
+[theme.light]
+primaryColor = "#1E40AF"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F8FAFC"
+textColor = "#0F172A"
+linkColor = "#0369A1"
+borderColor = "#E2E8F0"
+codeTextColor = "#1E3A8A"
+codeBackgroundColor = "#F1F5F9"
+dataframeBorderColor = "#E2E8F0"
+dataframeHeaderBackgroundColor = "#EFF6FF"
+dataframeHeaderTextColor = "#0F172A"
+chartCategoricalColors = ["#1E40AF", "#0284C7", "#0EA5E9", "#0D9488", "#D97706", "#64748B"]
+chartSequentialColors = ["#F0F9FF", "#E0F2FE", "#BAE6FD", "#7DD3FC", "#38BDF8", "#0EA5E9", "#0284C7", "#0369A1", "#1E40AF", "#1E3A8A"]
+
+[theme.light.sidebar]
+backgroundColor = "#F8FAFC"
+secondaryBackgroundColor = "#EFF6FF"
+textColor = "#0F172A"
+codeTextColor = "#1E3A8A"
+codeBackgroundColor = "#EFF6FF"
+borderColor = "#E2E8F0"
+primaryColor = "#1E40AF"
+linkColor = "#0369A1"
+paddingTop = "1rem"
+paddingBottom = "1.5rem"
+
+[theme.dark]
+primaryColor = "#2563EB"
+backgroundColor = "#0B1120"
+secondaryBackgroundColor = "#131C31"
+textColor = "#F8FAFC"
+linkColor = "#38BDF8"
+borderColor = "#24324D"
+codeTextColor = "#E0F2FE"
+codeBackgroundColor = "#131C31"
+dataframeBorderColor = "#24324D"
+dataframeHeaderBackgroundColor = "#1A2642"
+dataframeHeaderTextColor = "#F8FAFC"
+chartCategoricalColors = ["#60A5FA", "#38BDF8", "#2DD4BF", "#818CF8", "#FBBF24", "#94A3B8"]
+chartSequentialColors = ["#0F172A", "#172554", "#1E3A8A", "#1E40AF", "#1D4ED8", "#2563EB", "#3B82F6", "#0284C7", "#0EA5E9", "#38BDF8"]
+
+[theme.dark.sidebar]
+backgroundColor = "#090E1A"
+secondaryBackgroundColor = "#111A2E"
+textColor = "#F8FAFC"
+codeTextColor = "#E0F2FE"
+codeBackgroundColor = "#111A2E"
+borderColor = "#24324D"
+primaryColor = "#2563EB"
+linkColor = "#38BDF8"
+paddingTop = "1rem"
+paddingBottom = "1.5rem"
