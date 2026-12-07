@@ -28,6 +28,7 @@ class ContentType(str, Enum):
 class PageDocument(BaseModel):
     """单页 PDF 解析结构化表示。"""
 
+    doc_id: str = "default"
     page_num: int
     chapter: str
     page_title: str
@@ -43,6 +44,7 @@ class PageDocument(BaseModel):
 class Chunk(BaseModel):
     """Slide-Aware 双层语义切片模型。"""
 
+    doc_id: str = "default"
     chunk_id: str
     page_num: int
     chunk_type: Literal["page_parent", "card_child"]
@@ -67,6 +69,7 @@ class QueryPlan(BaseModel):
 class RetrievedEvidence(BaseModel):
     """父页聚合后的检索证据条目。"""
 
+    doc_id: str = "default"
     page_num: int
     chapter: str
     page_title: str

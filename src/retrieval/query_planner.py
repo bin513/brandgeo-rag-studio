@@ -8,6 +8,7 @@ import re
 from src.config import RAGConfig
 from src.generation.prompts import build_query_planner_system_prompt
 from src.models import QueryPlan
+from src.services.resilience import OutboundCallGuard, is_retryable_upstream_error
 
 # 明确超出通用品牌 GEO 品宣 PDF 覆盖范围的领域特征词
 OUT_OF_DOMAIN_KEYWORDS = [
@@ -93,6 +94,15 @@ class WritingQueryPlanner:
 
     def __init__(self, config: RAGConfig) -> None:
         self.config = config
+        self._outbound_guard = OutboundCallGuard(
+            max_concurrency=max(1, int(getattr(config, "max_concurrent_generations", 4))),
+            timeout_seconds=float(getattr(config, "upstream_timeout_seconds", 30.0)),
+            max_attempts=max(1, int(getattr(config, "upstream_max_retries", 3))),
+            failure_threshold=max(1, int(getattr(config, "circuit_breaker_threshold", 5))),
+            recovery_timeout=float(
+                getattr(config, "circuit_breaker_recovery_seconds", 30.0)
+            ),
+        )
 
     def _rule_based_plan(self, topic: str, content_type: str) -> QueryPlan:
         lower = topic.lower()
@@ -210,10 +220,19 @@ class WritingQueryPlanner:
             ):
                 req_kwargs["extra_body"] = {"enable_thinking": False}
             try:
-                resp = client.chat.completions.create(**req_kwargs)
-            except Exception:
-                req_kwargs.pop("extra_body", None)
-                resp = client.chat.completions.create(**req_kwargs)
+                resp = self._outbound_guard.call_sync(
+                    client.chat.completions.create,
+                    **req_kwargs,
+                )
+            except Exception as exc:
+                if "extra_body" in req_kwargs and not is_retryable_upstream_error(exc):
+                    req_kwargs.pop("extra_body", None)
+                    resp = self._outbound_guard.call_sync(
+                        client.chat.completions.create,
+                        **req_kwargs,
+                    )
+                else:
+                    raise
             raw = (resp.choices[0].message.content or "").strip()
             parsed = _extract_json_block(raw)
             if not parsed:

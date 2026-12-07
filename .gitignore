@@ -18,7 +18,12 @@ volumes/
 data/parsed/
 data/index/
 data/custom_uploads/
+data/tenants/
+data/runtime/
 *.db
+*.db-wal
+*.db-shm
+*.sqlite3*
 *.npz
 
 # Agent / IDE / OS metadata

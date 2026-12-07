@@ -11,6 +11,7 @@ import jieba
 import numpy as np
 
 from src.config import RAGConfig
+from src.services.resilience import OutboundCallGuard
 
 
 def _l2_normalize(vectors: list[list[float]]) -> list[list[float]]:
@@ -60,6 +61,15 @@ class EmbeddingService:
         self.config = config
         self._fastembed_model: Any = None
         self._active_backend: str = ""
+        self._outbound_guard = OutboundCallGuard(
+            max_concurrency=max(1, int(getattr(config, "max_concurrent_generations", 4))),
+            timeout_seconds=float(getattr(config, "upstream_timeout_seconds", 60.0)),
+            max_attempts=max(1, int(getattr(config, "upstream_max_retries", 3))),
+            failure_threshold=max(1, int(getattr(config, "circuit_breaker_threshold", 5))),
+            recovery_timeout=float(
+                getattr(config, "circuit_breaker_recovery_seconds", 30.0)
+            ),
+        )
 
     @property
     def active_backend(self) -> str:
@@ -90,7 +100,8 @@ class EmbeddingService:
         batch_size = 16
         for i in range(0, len(texts), batch_size):
             batch = [t[:8000] if len(t) > 8000 else t for t in texts[i : i + batch_size]]
-            resp = client.embeddings.create(
+            resp = self._outbound_guard.call_sync(
+                client.embeddings.create,
                 model=self.config.embedding_model,
                 input=batch,
             )

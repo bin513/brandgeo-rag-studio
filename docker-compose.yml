@@ -27,3 +27,90 @@ services:
       retries: 5
     command: ["milvus", "run", "standalone"]
     restart: unless-stopped
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: brand-geo-api
+    ports:
+      - "8000:8000"
+    environment:
+      MILVUS_URI: http://standalone:19530
+      SQLITE_DB_PATH: /app/data/runtime/brandgeo.sqlite3
+      TENANTS_ROOT_DIR: /app/data/tenants
+      LLM_API_KEY: ${LLM_API_KEY:-}
+      LLM_BASE_URL: ${LLM_BASE_URL:-https://api.siliconflow.cn/v1}
+      LLM_MODEL: ${LLM_MODEL:-deepseek-ai/DeepSeek-V3}
+      TENANT_API_KEYS: ${TENANT_API_KEYS:-default:bgk_dev_default_2026}
+      REDIS_URL: ${REDIS_URL:-}
+      CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:8501,http://localhost:3000}
+      TASK_TIMEOUT_SECONDS: ${TASK_TIMEOUT_SECONDS:-300}
+      UPSTREAM_TIMEOUT_SECONDS: ${UPSTREAM_TIMEOUT_SECONDS:-60}
+      UPSTREAM_MAX_RETRIES: ${UPSTREAM_MAX_RETRIES:-3}
+      CIRCUIT_BREAKER_THRESHOLD: ${CIRCUIT_BREAKER_THRESHOLD:-5}
+      CIRCUIT_BREAKER_RECOVERY_SECONDS: ${CIRCUIT_BREAKER_RECOVERY_SECONDS:-30}
+      MAX_CONCURRENT_GENERATIONS: ${MAX_CONCURRENT_GENERATIONS:-4}
+      ALLOW_DEV_DEFAULT_KEY: ${ALLOW_DEV_DEFAULT_KEY:-false}
+      OMP_NUM_THREADS: "2"
+      OPENBLAS_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+    volumes:
+      - ./data:/app/data
+      - ./outputs:/app/outputs
+    depends_on:
+      standalone:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/healthz"]
+      interval: 15s
+      start_period: 20s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+
+  redis:
+    profiles: ["prod-queue"]
+    image: redis:7-alpine
+    container_name: brand-geo-redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - ./volumes/redis:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+
+  worker:
+    profiles: ["prod-queue"]
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: brand-geo-worker
+    command: ["arq", "src.services.task_queue.WorkerSettings"]
+    environment:
+      MILVUS_URI: http://standalone:19530
+      REDIS_URL: redis://redis:6379/0
+      SQLITE_DB_PATH: /app/data/runtime/brandgeo.sqlite3
+      TENANTS_ROOT_DIR: /app/data/tenants
+      LLM_API_KEY: ${LLM_API_KEY:-}
+      LLM_BASE_URL: ${LLM_BASE_URL:-https://api.siliconflow.cn/v1}
+      TASK_TIMEOUT_SECONDS: ${TASK_TIMEOUT_SECONDS:-300}
+      UPSTREAM_TIMEOUT_SECONDS: ${UPSTREAM_TIMEOUT_SECONDS:-60}
+      UPSTREAM_MAX_RETRIES: ${UPSTREAM_MAX_RETRIES:-3}
+      CIRCUIT_BREAKER_THRESHOLD: ${CIRCUIT_BREAKER_THRESHOLD:-5}
+      CIRCUIT_BREAKER_RECOVERY_SECONDS: ${CIRCUIT_BREAKER_RECOVERY_SECONDS:-30}
+      OMP_NUM_THREADS: "2"
+      OPENBLAS_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+    volumes:
+      - ./data:/app/data
+    depends_on:
+      standalone:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    restart: unless-stopped

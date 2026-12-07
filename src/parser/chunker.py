@@ -46,16 +46,26 @@ class SlideHierarchicalChunker:
             parts.append("\n".join(buf))
         return parts
 
-    def chunk_pages(self, pages: list[PageDocument], persist: bool = True) -> list[Chunk]:
+    def chunk_pages(
+        self,
+        pages: list[PageDocument],
+        persist: bool = True,
+        doc_id: str = "default",
+    ) -> list[Chunk]:
         chunks: list[Chunk] = []
 
         for page in pages:
+            page_doc_id = getattr(page, "doc_id", "default") or "default"
+            effective_doc_id = (
+                page_doc_id if (doc_id == "default" and page_doc_id != "default") else doc_id
+            )
             # 1. 每页必建 1 个完整页级 Parent Chunk
             parent_ctx = format_contextual_text(
                 page.chapter, page.page_num, page.page_title, page.merged_text
             )
             chunks.append(
                 Chunk(
+                    doc_id=effective_doc_id,
                     chunk_id=f"P{page.page_num:02d}_parent",
                     page_num=page.page_num,
                     chunk_type="page_parent",
@@ -94,6 +104,7 @@ class SlideHierarchicalChunker:
                         )
                         chunks.append(
                             Chunk(
+                                doc_id=effective_doc_id,
                                 chunk_id=f"P{page.page_num:02d}_c{idx:02d}",
                                 page_num=page.page_num,
                                 chunk_type="card_child",

@@ -6,6 +6,7 @@ import re
 from collections import defaultdict
 from typing import Any
 
+import anyio
 import httpx
 
 from src.config import RAGConfig
@@ -19,10 +20,11 @@ from src.models import (
     SufficiencyLevel,
     SufficiencyReport,
 )
+from src.services.resilience import CircuitBreakerOpenError
 
 
 class HybridRetriever:
-    """多路检索、融合精排与充分性门控核心引擎。"""
+    """多路检索、融合精排与充分性门控核心引擎（支持单库与多租户/多文档隔离检索）。"""
 
     def __init__(
         self,
@@ -31,25 +33,29 @@ class HybridRetriever:
         milvus_store: MilvusVectorStore,
         bm25_store: BM25LexicalStore,
         pages: list[PageDocument],
+        llm_guard: Any | None = None,
     ) -> None:
         self.config = config
         self.embedder = embedder
         self.milvus_store = milvus_store
         self.bm25_store = bm25_store
+        self.llm_guard = llm_guard
         self.pages_by_num: dict[int, PageDocument] = {p.page_num: p for p in pages}
+        self.pages_by_key: dict[tuple[str, int], PageDocument] = {
+            (str(getattr(p, "doc_id", "default") or "default"), p.page_num): p
+            for p in pages
+        }
 
-    def _call_reranker(
+    def _prepare_rerank_request(
         self, query: str, documents: list[str]
-    ) -> dict[int, float]:
-        """调用硅基流动 /v1/rerank 接口（BAAI/bge-reranker-v2-m3），失败时静默降级。"""
+    ) -> tuple[str, dict[str, str], dict[str, Any]] | None:
         if not (
             self.config.enable_reranker
             and self.config.has_api_key
             and "siliconflow" in self.config.llm_base_url.lower()
             and documents
         ):
-            return {}
-
+            return None
         url = f"{self.config.llm_base_url.rstrip('/')}/rerank"
         headers = {
             "Authorization": f"Bearer {self.config.llm_api_key}",
@@ -62,99 +68,151 @@ class HybridRetriever:
             "top_n": len(documents),
             "return_documents": False,
         }
+        return url, headers, payload
+
+    @staticmethod
+    def _parse_rerank_scores(data: dict[str, Any]) -> dict[int, float]:
+        scores: dict[int, float] = {}
+        for item in data.get("results", []):
+            idx = int(item["index"])
+            scores[idx] = float(item["relevance_score"])
+        return scores
+
+    def _call_reranker(
+        self, query: str, documents: list[str]
+    ) -> dict[int, float]:
+        """调用硅基流动 /v1/rerank 接口（BAAI/bge-reranker-v2-m3），失败时静默降级。"""
+        req = self._prepare_rerank_request(query, documents)
+        if req is None:
+            return {}
+        url, headers, payload = req
         try:
             with httpx.Client(timeout=20.0) as client:
                 resp = client.post(url, headers=headers, json=payload)
                 if resp.status_code != 200:
                     return {}
-                data = resp.json()
-                scores: dict[int, float] = {}
-                for item in data.get("results", []):
-                    idx = int(item["index"])
-                    scores[idx] = float(item["relevance_score"])
-                return scores
+                return self._parse_rerank_scores(resp.json())
         except Exception:
             return {}
 
-    def retrieve(
+    async def _call_reranker_async(
         self,
-        query_plan: QueryPlan,
-        top_k_pages: int | None = None,
-    ) -> list[RetrievedEvidence]:
-        if not query_plan.in_domain:
-            return []
+        query: str,
+        documents: list[str],
+        *,
+        llm_guard: Any | None = None,
+    ) -> dict[int, float]:
+        """异步调用硅基流动 /v1/rerank 接口，支持出口熔断/重试守护，非熔断异常静默降级。"""
+        req = self._prepare_rerank_request(query, documents)
+        if req is None:
+            return {}
+        url, headers, payload = req
+        guard = llm_guard or self.llm_guard
 
-        k_pages = top_k_pages or self.config.default_top_k_pages
-        queries = list(dict.fromkeys([query_plan.original_topic] + query_plan.sub_queries))
+        async def _do_post() -> dict[int, float]:
+            async with httpx.AsyncClient(timeout=20.0) as client:
+                resp = await client.post(url, headers=headers, json=payload)
+                if resp.status_code >= 400:
+                    resp.raise_for_status()
+                return self._parse_rerank_scores(resp.json())
 
-        rrf_scores: dict[str, float] = defaultdict(float)
-        dense_scores: dict[str, float] = defaultdict(float)
-        bm25_scores: dict[str, float] = defaultdict(float)
-        chunk_records: dict[str, dict[str, Any]] = {}
-        chunk_queries: dict[str, list[str]] = defaultdict(list)
+        try:
+            if guard is not None:
+                return await guard.call(_do_post)
+            return await _do_post()
+        except CircuitBreakerOpenError:
+            raise
+        except Exception:
+            return {}
+
+    def _accumulate_hits(
+        self,
+        queries: list[str],
+        dense_search_fn: Any,
+        sparse_search_fn: Any,
+        *,
+        default_doc_id: str = "default",
+    ) -> tuple[
+        dict[tuple[str, str], float],
+        dict[tuple[str, str], float],
+        dict[tuple[str, str], float],
+        dict[tuple[str, str], dict[str, Any]],
+        dict[tuple[str, str], list[str]],
+    ]:
+        rrf_scores: dict[tuple[str, str], float] = defaultdict(float)
+        dense_scores: dict[tuple[str, str], float] = defaultdict(float)
+        bm25_scores: dict[tuple[str, str], float] = defaultdict(float)
+        chunk_records: dict[tuple[str, str], dict[str, Any]] = {}
+        chunk_queries: dict[tuple[str, str], list[str]] = defaultdict(list)
 
         for q in queries:
             q_vec, _, _ = self.embedder.embed_query(q)
-            dense_hits = self.milvus_store.search(
-                q_vec, top_k=self.config.top_k_per_subquery
-            )
+            dense_hits = dense_search_fn(q_vec)
             for rank, hit in enumerate(dense_hits, start=1):
-                cid = str(hit["chunk_id"])
-                chunk_records[cid] = hit
-                dense_scores[cid] = max(dense_scores[cid], float(hit["score"]))
-                rrf_scores[cid] += 1.0 / (self.config.rrf_k + rank)
-                if q not in chunk_queries[cid]:
-                    chunk_queries[cid].append(q)
+                doc_key = str(hit.get("doc_id") or default_doc_id)
+                ckey = (doc_key, str(hit["chunk_id"]))
+                chunk_records[ckey] = hit
+                dense_scores[ckey] = max(dense_scores[ckey], float(hit["score"]))
+                rrf_scores[ckey] += 1.0 / (self.config.rrf_k + rank)
+                if q not in chunk_queries[ckey]:
+                    chunk_queries[ckey].append(q)
 
-            sparse_hits = self.bm25_store.search(
-                q, top_k=self.config.top_k_per_subquery
-            )
+            sparse_hits = sparse_search_fn(q)
             for rank, hit in enumerate(sparse_hits, start=1):
-                cid = str(hit["chunk_id"])
-                chunk_records[cid] = hit
-                bm25_scores[cid] = max(bm25_scores[cid], float(hit["score"]))
-                rrf_scores[cid] += 1.0 / (self.config.rrf_k + rank)
-                if q not in chunk_queries[cid]:
-                    chunk_queries[cid].append(q)
+                doc_key = str(hit.get("doc_id") or default_doc_id)
+                ckey = (doc_key, str(hit["chunk_id"]))
+                chunk_records[ckey] = hit
+                bm25_scores[ckey] = max(bm25_scores[ckey], float(hit["score"]))
+                rrf_scores[ckey] += 1.0 / (self.config.rrf_k + rank)
+                if q not in chunk_queries[ckey]:
+                    chunk_queries[ckey].append(q)
 
-        if not chunk_records:
-            return []
+        return rrf_scores, dense_scores, bm25_scores, chunk_records, chunk_queries
 
-        # 按 RRF 初筛 Top 24 切片，送入可选 Reranker 精排
-        sorted_cids = sorted(
-            rrf_scores.keys(), key=lambda c: rrf_scores[c], reverse=True
-        )[:24]
-        rerank_docs = [chunk_records[cid]["text"] for cid in sorted_cids]
-        rerank_map = self._call_reranker(query_plan.original_topic, rerank_docs)
-        max_rrf = max(rrf_scores[c] for c in sorted_cids) or 1.0
+    def _aggregate_evidences(
+        self,
+        sorted_ckeys: list[tuple[str, str]],
+        rrf_scores: dict[tuple[str, str], float],
+        dense_scores: dict[tuple[str, str], float],
+        bm25_scores: dict[tuple[str, str], float],
+        chunk_records: dict[tuple[str, str], dict[str, Any]],
+        chunk_queries: dict[tuple[str, str], list[str]],
+        rerank_map: dict[int, float],
+        k_pages: int,
+        *,
+        scoped: bool,
+    ) -> list[RetrievedEvidence]:
+        max_rrf = max(rrf_scores[c] for c in sorted_ckeys) or 1.0
+        page_agg: dict[tuple[str, int], dict[str, Any]] = {}
 
-        # 父页聚合：将同一页命中的多个 child/parent chunk 聚合回整页上下文
-        page_agg: dict[int, dict[str, Any]] = {}
-        for idx, cid in enumerate(sorted_cids):
-            rec = chunk_records[cid]
+        for idx, ckey in enumerate(sorted_ckeys):
+            rec = chunk_records[ckey]
+            rec_doc_id = ckey[0]
             pnum = int(rec["page_num"])
+            page_key = (rec_doc_id, pnum) if scoped else ("default", pnum)
+
             rerank_val = rerank_map.get(idx)
-            norm_rrf = rrf_scores[cid] / max_rrf
+            norm_rrf = rrf_scores[ckey] / max_rrf
             combined = (
                 0.65 * rerank_val + 0.35 * norm_rrf
                 if rerank_val is not None
-                else rrf_scores[cid]
+                else rrf_scores[ckey]
             )
 
-            if pnum not in page_agg:
-                page_agg[pnum] = {
-                    "dense_score": dense_scores[cid],
-                    "bm25_score": bm25_scores[cid],
-                    "rrf_score": rrf_scores[cid],
+            if page_key not in page_agg:
+                page_agg[page_key] = {
+                    "dense_score": dense_scores[ckey],
+                    "bm25_score": bm25_scores[ckey],
+                    "rrf_score": rrf_scores[ckey],
                     "rerank_score": rerank_val,
                     "final_score": combined,
                     "snippets": [],
                     "queries": [],
                 }
-            entry = page_agg[pnum]
-            entry["dense_score"] = max(entry["dense_score"], dense_scores[cid])
-            entry["bm25_score"] = max(entry["bm25_score"], bm25_scores[cid])
-            entry["rrf_score"] = max(entry["rrf_score"], rrf_scores[cid])
+            entry = page_agg[page_key]
+            entry["dense_score"] = max(entry["dense_score"], dense_scores[ckey])
+            entry["bm25_score"] = max(entry["bm25_score"], bm25_scores[ckey])
+            entry["rrf_score"] = max(entry["rrf_score"], rrf_scores[ckey])
             if rerank_val is not None:
                 entry["rerank_score"] = max(
                     entry["rerank_score"] if entry["rerank_score"] is not None else 0.0,
@@ -165,19 +223,33 @@ class HybridRetriever:
             snippet_body = rec["text"]
             if "\n" in snippet_body and snippet_body.startswith("[章节:"):
                 snippet_body = snippet_body.split("\n", 1)[1].strip()
-            if snippet_body and snippet_body not in entry["snippets"] and len(entry["snippets"]) < 3:
+            if (
+                snippet_body
+                and snippet_body not in entry["snippets"]
+                and len(entry["snippets"]) < 3
+            ):
                 entry["snippets"].append(snippet_body[:360])
-            for q in chunk_queries[cid]:
+            for q in chunk_queries[ckey]:
                 if q not in entry["queries"]:
                     entry["queries"].append(q)
 
+        supports_doc_id = "doc_id" in RetrievedEvidence.model_fields
         evidences: list[RetrievedEvidence] = []
-        for pnum, info in sorted(
+        for (rec_doc_id, pnum), info in sorted(
             page_agg.items(), key=lambda item: item[1]["final_score"], reverse=True
         )[:k_pages]:
-            page_doc = self.pages_by_num.get(pnum)
+            page_doc = (
+                self.pages_by_key.get((rec_doc_id, pnum))
+                if scoped
+                else self.pages_by_num.get(pnum)
+            )
             if not page_doc:
                 continue
+            extra_kwargs: dict[str, Any] = {}
+            if supports_doc_id:
+                extra_kwargs["doc_id"] = str(
+                    getattr(page_doc, "doc_id", rec_doc_id) or rec_doc_id
+                )
             evidences.append(
                 RetrievedEvidence(
                     page_num=pnum,
@@ -196,10 +268,209 @@ class HybridRetriever:
                     ),
                     final_score=round(info["final_score"], 4),
                     image_path=page_doc.image_path,
+                    **extra_kwargs,
                 )
             )
 
         return evidences
+
+    def _scoped_search_fns(
+        self,
+        tenant_id: str,
+        workspace_id: str,
+        doc_id: str | None,
+    ) -> tuple[Any, Any]:
+        search_milvus = getattr(self.milvus_store, "search_scoped", None)
+        if search_milvus is not None:
+
+            def _dense(q_vec: list[float]) -> list[dict[str, Any]]:
+                return search_milvus(
+                    q_vec,
+                    tenant_id=tenant_id,
+                    workspace_id=workspace_id,
+                    top_k=self.config.top_k_per_subquery,
+                    doc_id=doc_id,
+                )
+
+        elif tenant_id == "default" and workspace_id == "default" and doc_id is None:
+
+            def _dense(q_vec: list[float]) -> list[dict[str, Any]]:
+                return self.milvus_store.search(
+                    q_vec, top_k=self.config.top_k_per_subquery
+                )
+
+        else:
+            raise RuntimeError(
+                "MilvusVectorStore 缺少 search_scoped 方法，无法执行多租户隔离检索"
+            )
+
+        search_bm25 = getattr(self.bm25_store, "search_scoped", None)
+        if search_bm25 is not None:
+
+            def _sparse(q: str) -> list[dict[str, Any]]:
+                return search_bm25(
+                    q,
+                    top_k=self.config.top_k_per_subquery,
+                    doc_id=doc_id,
+                )
+
+        elif doc_id is None:
+
+            def _sparse(q: str) -> list[dict[str, Any]]:
+                return self.bm25_store.search(q, top_k=self.config.top_k_per_subquery)
+
+        else:
+            raise RuntimeError(
+                "BM25LexicalStore 缺少 search_scoped 方法，无法按 doc_id 过滤检索"
+            )
+
+        return _dense, _sparse
+
+    def retrieve(
+        self,
+        query_plan: QueryPlan,
+        top_k_pages: int | None = None,
+    ) -> list[RetrievedEvidence]:
+        if not query_plan.in_domain:
+            return []
+
+        k_pages = top_k_pages or self.config.default_top_k_pages
+        queries = list(
+            dict.fromkeys([query_plan.original_topic] + query_plan.sub_queries)
+        )
+
+        rrf_scores, dense_scores, bm25_scores, chunk_records, chunk_queries = (
+            self._accumulate_hits(
+                queries,
+                lambda q_vec: self.milvus_store.search(
+                    q_vec, top_k=self.config.top_k_per_subquery
+                ),
+                lambda q: self.bm25_store.search(
+                    q, top_k=self.config.top_k_per_subquery
+                ),
+            )
+        )
+
+        if not chunk_records:
+            return []
+
+        sorted_ckeys = sorted(
+            rrf_scores.keys(), key=lambda c: rrf_scores[c], reverse=True
+        )[:24]
+        rerank_docs = [chunk_records[ckey]["text"] for ckey in sorted_ckeys]
+        rerank_map = self._call_reranker(query_plan.original_topic, rerank_docs)
+
+        return self._aggregate_evidences(
+            sorted_ckeys,
+            rrf_scores,
+            dense_scores,
+            bm25_scores,
+            chunk_records,
+            chunk_queries,
+            rerank_map,
+            k_pages,
+            scoped=False,
+        )
+
+    def retrieve_scoped(
+        self,
+        query_plan: QueryPlan,
+        tenant_id: str,
+        workspace_id: str,
+        top_k_pages: int | None = None,
+        doc_id: str | None = None,
+    ) -> list[RetrievedEvidence]:
+        """按租户 / 工作空间 / 可选文档隔离检索，并按 (doc_id, page_num) 做父页聚合。"""
+        if not query_plan.in_domain:
+            return []
+
+        k_pages = top_k_pages or self.config.default_top_k_pages
+        queries = list(
+            dict.fromkeys([query_plan.original_topic] + query_plan.sub_queries)
+        )
+        dense_fn, sparse_fn = self._scoped_search_fns(tenant_id, workspace_id, doc_id)
+
+        rrf_scores, dense_scores, bm25_scores, chunk_records, chunk_queries = (
+            self._accumulate_hits(
+                queries,
+                dense_fn,
+                sparse_fn,
+                default_doc_id=doc_id or "default",
+            )
+        )
+
+        if not chunk_records:
+            return []
+
+        sorted_ckeys = sorted(
+            rrf_scores.keys(), key=lambda c: rrf_scores[c], reverse=True
+        )[:24]
+        rerank_docs = [chunk_records[ckey]["text"] for ckey in sorted_ckeys]
+        rerank_map = self._call_reranker(query_plan.original_topic, rerank_docs)
+
+        return self._aggregate_evidences(
+            sorted_ckeys,
+            rrf_scores,
+            dense_scores,
+            bm25_scores,
+            chunk_records,
+            chunk_queries,
+            rerank_map,
+            k_pages,
+            scoped=True,
+        )
+
+    async def retrieve_scoped_async(
+        self,
+        query_plan: QueryPlan,
+        tenant_id: str,
+        workspace_id: str,
+        top_k_pages: int | None = None,
+        doc_id: str | None = None,
+    ) -> list[RetrievedEvidence]:
+        """异步隔离检索：将同步向量/BM25查询卸载到工作线程，并使用异步 Reranker。"""
+        if not query_plan.in_domain:
+            return []
+
+        k_pages = top_k_pages or self.config.default_top_k_pages
+        queries = list(
+            dict.fromkeys([query_plan.original_topic] + query_plan.sub_queries)
+        )
+        dense_fn, sparse_fn = self._scoped_search_fns(tenant_id, workspace_id, doc_id)
+
+        rrf_scores, dense_scores, bm25_scores, chunk_records, chunk_queries = (
+            await anyio.to_thread.run_sync(
+                lambda: self._accumulate_hits(
+                    queries,
+                    dense_fn,
+                    sparse_fn,
+                    default_doc_id=doc_id or "default",
+                )
+            )
+        )
+
+        if not chunk_records:
+            return []
+
+        sorted_ckeys = sorted(
+            rrf_scores.keys(), key=lambda c: rrf_scores[c], reverse=True
+        )[:24]
+        rerank_docs = [chunk_records[ckey]["text"] for ckey in sorted_ckeys]
+        rerank_map = await self._call_reranker_async(
+            query_plan.original_topic, rerank_docs
+        )
+
+        return self._aggregate_evidences(
+            sorted_ckeys,
+            rrf_scores,
+            dense_scores,
+            bm25_scores,
+            chunk_records,
+            chunk_queries,
+            rerank_map,
+            k_pages,
+            scoped=True,
+        )
 
     def evaluate_sufficiency(
         self, query_plan: QueryPlan, evidences: list[RetrievedEvidence]
